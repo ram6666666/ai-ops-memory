@@ -19,6 +19,23 @@ Agent SDK
 Cloud Agents
 Qoder Mobile
 QoderWake
+更多
+Qoder
+Qoder
+IDE
+IDE
+JetBrains 插件
+JetBrains 插件
+Qoder CLI
+Qoder CLI
+Agent SDK
+Agent SDK
+Cloud Agents
+Cloud Agents
+Qoder Mobile
+Qoder Mobile
+QoderWake
+QoderWake
 Qoder 更新日志
 本文汇总 QoderWork 的版本更新记录，按发布时间倒序排列。 还没下载吗？
 立即获取
@@ -706,6 +723,6 @@ QoderWork 0.0.26
 我能做的远不止这些——从竞品调研报告的自动化生成、旅行行程的全套规划，到学术论文的端到端研究辅助，只要你能描述出来，我就能帮你搞定。 当前版本支持 macOS，Windows 正在路上。使用你的 Qoder 账号登录即可，Credits 额度通用。 让我们一起探索更高效的工作方式，开启这段令人振奋的 AI 协作之旅吧！
 Qoder 更新日志
 home page
-zh
+简体中文
 Qoder
 Qoder 更新日志

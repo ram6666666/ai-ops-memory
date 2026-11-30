@@ -19,6 +19,23 @@ Agent SDK
 Cloud Agents
 Qoder Mobile
 QoderWake
+More
+Qoder
+Qoder
+IDE
+IDE
+JetBrains Plugin
+JetBrains Plugin
+Qoder CLI
+Qoder CLI
+Agent SDK
+Agent SDK
+Cloud Agents
+Cloud Agents
+Qoder Mobile
+Qoder Mobile
+QoderWake
+QoderWake
 Qoder
 Qoder Release Notes
 Qoder Release Notes
@@ -664,6 +681,6 @@ Our direction is clear: fewer handoffs, more trustworthy results.
 As Coding becomes a universal capability, a coding agent gives anyone the power to turn ideas into reality.
 Qoder Changelog
 home page
-en
+English
 Qoder
 Qoder Release Notes

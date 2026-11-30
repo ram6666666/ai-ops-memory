@@ -11,15 +11,15 @@
     "kimi-work-release-notes": {
       "baseline_at": "2026-09-03T01:07:07+00:00",
       "content_type": "text/html; charset=utf-8",
-      "last_changed_at": "2026-11-26T18:25:00+00:00",
-      "sha256": "e468ca865ae6b29820e7f8a75edba267200a4ccb391bcc3058e54d22a5f8d443",
+      "last_changed_at": "2026-11-30T21:24:51+00:00",
+      "sha256": "98fdd358269168cec14cdbccf7ed359e6c40721e6bfc8581a5eedb39cfeb4a63",
       "url": "https://www.kimi.ai/zh-hans/help/kimi-work/release-notes"
     },
     "openai-chatgpt-release-notes": {
       "baseline_at": "2026-09-28T16:44:39+00:00",
       "content_type": "text/html; charset=utf-8",
-      "last_changed_at": "2026-11-29T16:55:54+00:00",
-      "sha256": "1a9fd46a5cb4ea834ea5222a33934b18927450e7907049b472bd5b6d96e82382",
+      "last_changed_at": "2026-11-30T21:24:51+00:00",
+      "sha256": "ffd4a6700dde5488d7e0e2d13d32b5118ed0ce750135c5c8546508a486c768fd",
       "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
     },
     "openai-codex-changelog": {
@@ -32,15 +32,15 @@
     "qoder-release-notes": {
       "baseline_at": "2026-09-03T01:07:07+00:00",
       "content_type": "text/html; charset=utf-8",
-      "last_changed_at": "2026-11-27T18:10:36+00:00",
-      "sha256": "fe7b56ba65cc66a876012537166811e05160ed2fe83d6aa1d84d0f0825a75c8a",
+      "last_changed_at": "2026-11-30T21:24:51+00:00",
+      "sha256": "e4b4c9b72c33fab22823650e93666ba770f39581dc5b70125a2aa45cbd09ee82",
       "url": "https://docs.qoder.com/release-notes/qoder"
     },
     "qoderwork-release-notes": {
       "baseline_at": "2026-09-03T01:07:07+00:00",
       "content_type": "text/html; charset=utf-8",
-      "last_changed_at": "2026-11-10T16:24:38+00:00",
-      "sha256": "443f1a36f30d8003be238f64cb1d8cac250820183a22dc07d20a50b2d7d50605",
+      "last_changed_at": "2026-11-30T21:24:51+00:00",
+      "sha256": "6bf57896b9c9a4dee98170efa86a6732f812bfc9a4fb1bb9493bb55c4796b8f5",
       "url": "https://docs.qoder.com/zh/release-notes/qoderwork"
     }
   }
