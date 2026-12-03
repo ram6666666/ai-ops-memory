@@ -338,6 +338,7 @@ SPIFFE
 Idira
 IP egress ranges
 Operations
+Health alerts
 Rate limits
 Spend limits
 Admin APIs
@@ -16366,4 +16367,4 @@ instructions, and managed deny-read rules remain enforced after permission chang
 Improved credential redaction in app-server diagnostics, including provider, authentication refresh, and attestation fields. (
 #39993
 )
-Fixed remote MCP bearer-token lookup and required-server startup w
+Fixed remote MCP bearer-token lookup and required-se

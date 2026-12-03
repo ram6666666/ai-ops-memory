@@ -5,7 +5,47 @@ ChatGPT
 ChatGPT release notes
 ChatGPT release notes
 Review the latest updates and release notes for ChatGPT.
-Updated: 6 hours ago
+Updated: 12 hours ago
+December 2, 2026
+Dots are now available on Plus in supported regions and on Pro in the EEA, UK, and Switzerland
+Dots are available to ChatGPT Plus users aged 18 and older in supported regions. ChatGPT Pro users aged 18 and older can now also use dots in the European Economic Area (EEA), the UK, and Switzerland.
+Your dot is a proactive assistant in ChatGPT that can keep working between conversations. For example, it can flag a price increase and help you negotiate a reduction, flag a schedule conflict you didn’t notice, or take on ongoing responsibilities like managing your sales tracker.
+We’re also rolling out the Activity view for your dot, which lets you see what your dot is working on, what it’s already done, and what it’s keeping an eye on in the background. Now, when your dot uses its cloud computer, you can follow along right in the conversation. And with your approval, it can also sign in to supported websites using logins saved in your ChatGPT Password Manager, connected 1Password vault, or your local password manager on iOS and Android.
+Eligible Plus and Pro users in the US can use ChatGPT Wallet as soon as they have a dot.
+To get started, open
+chatgpt.com/dots
+in a desktop browser or find your dot in the ChatGPT desktop or mobile app. Learn how to
+set up your dot and connect apps
+.
+An updated ChatGPT mobile experience
+We’re also gradually rolling out an updated
+mobile experience
+to ChatGPT Plus, Pro, and Business users, including those on iPhone Duo. You can pin your favorite features to the tab bar and open the More tab to discover more of what ChatGPT can do.
+Sign in to websites with 1Password in ChatGPT Work and dots
+You can now use 1Password with ChatGPT Work on ChatGPT Plus, Pro, and Business. If you have a dot, you can also use 1Password when your dot asks you to sign in. When 1Password is offered, you can choose and approve a saved login from your connected 1Password vault. Your password isn’t shown to the AI model.
+When you’re prompted to sign in, select
+1Password
+. You can connect a personal 1Password account hosted on 1password.com during sign-in or in
+Settings > Passwords
+. You can disconnect 1Password at any time. For step-by-step instructions, see
+Using cloud browser in ChatGPT
+.
+Updated Salesforce workflows in ChatGPT (beta)
+The updated Salesforce plugin brings more sales, marketing, and revenue operations work into ChatGPT. If your workspace has access, you can use the Salesforce data and workflows your team already works with.
+Sales Cloud.
+Review deals at risk, prepare for customer meetings, draft follow-ups, and prepare updates to opportunities.
+Marketing Cloud.
+Draft targeted campaigns for review, assess performance, and identify what to improve.
+Revenue Cloud.
+Use Salesforce product and pricing data to build or revise quotes and route them through Salesforce for approval.
+Use the Salesforce plugin across ChatGPT, in voice or with your dot. For example, you can talk through what’s changed on an account using voice in ChatGPT, then ask your dot to keep the meeting brief up to date and flag changes in Slack. Access to individual workflows, voice, and dots depends on your plan and workspace settings.
+Workspace admins control access to the plugin and which tools can change records. Salesforce still applies the connected account’s permissions, validation rules, and required approvals.
+Review proposed record changes and follow any confirmation prompts.
+Open the
+Salesforce plugin
+in your ChatGPT workspace and connect your Salesforce account if prompted. If your team already uses the plugin, ask your admin to review allowed tools and how new tools are enabled.
+Read more about the salesforce plugin
+.
 December 1, 2026
 Find movies and showtimes in ChatGPT
 ChatGPT can now help you find movies playing nearby, compare theaters and showtimes, and open ticket links on the provider’s website. Ask about a movie, theater, or location to plan your next trip to the movies.

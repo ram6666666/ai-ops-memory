@@ -4,8 +4,8 @@
     "claude-code-feed": {
       "baseline_at": "2026-09-03T01:07:07+00:00",
       "content_type": "text/plain; charset=utf-8",
-      "last_changed_at": "2026-12-02T05:45:38+00:00",
-      "sha256": "fec2b41b4bbaf505364e5fb7286d54c39feda2173c14735e8fc82eb260f4ef8e",
+      "last_changed_at": "2026-12-03T10:13:10+00:00",
+      "sha256": "33e6ca2eade5a4150ddc952ba81267ca1cf8966fc242a7353e838352b0b035ad",
       "url": "https://raw.githubusercontent.com/anthropics/claude-code/main/feed.xml"
     },
     "kimi-work-release-notes": {
@@ -18,22 +18,22 @@
     "openai-chatgpt-release-notes": {
       "baseline_at": "2026-09-28T16:44:39+00:00",
       "content_type": "text/html; charset=utf-8",
-      "last_changed_at": "2026-12-02T05:45:38+00:00",
-      "sha256": "d35c965252ea5f3bca4d7858ddb638451d31550c3897eda46ce10b85bbebfc84",
+      "last_changed_at": "2026-12-03T10:13:10+00:00",
+      "sha256": "2cd60e3d003d10fe11071a5e2b1d3add57037bf08cb64c89efaf219931cc543d",
       "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
     },
     "openai-codex-changelog": {
       "baseline_at": "2026-09-28T16:44:39+00:00",
       "content_type": "text/html; charset=utf-8",
-      "last_changed_at": "2026-12-02T05:45:38+00:00",
-      "sha256": "92a449cd1f5c3854339cb02185eebd11646d77746756fb9f2540ebdea26869a1",
+      "last_changed_at": "2026-12-03T10:13:10+00:00",
+      "sha256": "55c14c25122ea34716a669eba95e868b61c8b35fa6bbecb0541957efd567117c",
       "url": "https://help.openai.com/en/articles/11428266-codex-changelog"
     },
     "qoder-release-notes": {
       "baseline_at": "2026-09-03T01:07:07+00:00",
       "content_type": "text/html; charset=utf-8",
-      "last_changed_at": "2026-12-02T05:45:38+00:00",
-      "sha256": "738927c722d234e7ec8d87179409bc15290b02fd8638ef603851f362adf6c816",
+      "last_changed_at": "2026-12-03T10:13:10+00:00",
+      "sha256": "d8e563da6850af93896bce39f0a78d4bac08462a67466a55f44d2c5a3e72e73f",
       "url": "https://docs.qoder.com/release-notes/qoder"
     },
     "qoderwork-release-notes": {
