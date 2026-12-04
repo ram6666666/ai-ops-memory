@@ -5,7 +5,29 @@ ChatGPT
 ChatGPT release notes
 ChatGPT release notes
 Review the latest updates and release notes for ChatGPT.
-Updated: 12 hours ago
+Updated: 13 hours ago
+December 3, 2026
+Tax Checkup in ChatGPT
+Tax Checkup helps you gather and organize information to prepare for tax season. It estimates what you may owe or get back and explores tax breaks that may apply to you. Start with the information you already have and refine your estimate as you get new details. You can get started without tax documents or a linked bank account.
+Tax Checkup is
+rolling out
+in Chat to eligible Free, Go, Plus, and Pro users in the U.S. To start, ask ChatGPT to run a tax checkup.
+Tax Checkup does not file your return or make payments for you. Make sure to check important details against your records, and consult a qualified tax professional if you need advice about your situation.
+For more information, see:
+Finances in ChatGPT
+.
+Edit plugins directly in ChatGPT
+You can now edit a plugin directly in ChatGPT without starting a conversation, if you have plugin edit permissions. For example, you can open a skill and update a single instruction or correct a detail in a reference file. The visual editor also lets you rename the plugin, change its description, and add or remove skills.
+Open
+Plugins
+, choose a plugin you have permission to edit, and select
+Edit
+from the
+more options menu (•••)
+. You can still describe changes in chat.
+Learn more about
+editing plugins
+.
 December 2, 2026
 Dots are now available on Plus in supported regions and on Pro in the EEA, UK, and Switzerland
 Dots are available to ChatGPT Plus users aged 18 and older in supported regions. ChatGPT Pro users aged 18 and older can now also use dots in the European Economic Area (EEA), the UK, and Switzerland.
