@@ -5,7 +5,17 @@ ChatGPT
 ChatGPT release notes
 ChatGPT release notes
 Review the latest updates and release notes for ChatGPT.
-Updated: 13 hours ago
+Updated: 14 hours ago
+December 4, 2026
+Composer predictions for ChatGPT Pro
+Composer predictions
+are now out of beta. After a reply in a chat, you may see a suggested next message based on your current conversation. To add a suggestion to the message box, press
+Tab
+on desktop or web, or
+Space
+on mobile - you can edit it before sending or write your own message instead.
+For personal ChatGPT Pro users aged 18 and older in supported regions, predictions remain available in local and SSH threads in the Codex desktop app. We’re gradually expanding access to Codex cloud threads and to ChatGPT Work on desktop, web, and mobile.
+Generating suggestions doesn’t cost extra, use credits, or count toward usage limits. Normal limits and billing apply when you send a message.
 December 3, 2026
 Tax Checkup in ChatGPT
 Tax Checkup helps you gather and organize information to prepare for tax season. It estimates what you may owe or get back and explores tax breaks that may apply to you. Start with the information you already have and refine your estimate as you get new details. You can get started without tax documents or a linked bank account.
