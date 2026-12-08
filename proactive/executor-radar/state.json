@@ -18,22 +18,22 @@
     "openai-chatgpt-release-notes": {
       "baseline_at": "2026-09-28T16:44:39+00:00",
       "content_type": "text/html; charset=utf-8",
-      "last_changed_at": "2026-12-07T21:51:32+00:00",
-      "sha256": "bb105a082e9fe9e5fdb93568147f5850c8f9591cfc7853d7819152c97b6f9e55",
+      "last_changed_at": "2026-12-08T20:24:10+00:00",
+      "sha256": "fda2d98c5f116e1bf304d0779144401f4fadf24d47a558035da90344503abd96",
       "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
     },
     "openai-codex-changelog": {
       "baseline_at": "2026-09-28T16:44:39+00:00",
       "content_type": "text/html; charset=utf-8",
-      "last_changed_at": "2026-12-05T17:12:46+00:00",
-      "sha256": "b665e88f91569b75685b4b5021767e96b7d558fcbcab2b9e0474819b1ae6609d",
+      "last_changed_at": "2026-12-08T20:24:10+00:00",
+      "sha256": "1619a6b48a523da8e3a1b175b0f571834dd9164e94310abf9e9fdb54879af09d",
       "url": "https://help.openai.com/en/articles/11428266-codex-changelog"
     },
     "qoder-release-notes": {
       "baseline_at": "2026-09-03T01:07:07+00:00",
       "content_type": "text/html; charset=utf-8",
-      "last_changed_at": "2026-12-03T10:13:10+00:00",
-      "sha256": "d8e563da6850af93896bce39f0a78d4bac08462a67466a55f44d2c5a3e72e73f",
+      "last_changed_at": "2026-12-08T20:24:10+00:00",
+      "sha256": "ada86a50e2880b3db2cbc40b1cf7d881f860d88d3762d8ea5b7d85e5c099dbff",
       "url": "https://docs.qoder.com/release-notes/qoder"
     },
     "qoderwork-release-notes": {
