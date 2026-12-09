@@ -618,7 +618,6 @@ AI Python 代码生成器
 AI C++ 代码生成器
 全部 AI 能力
 资源
-帮助中心
 AI Agent 详解
 多智能体系统
 什么是 Vibe Coding

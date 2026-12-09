@@ -50,8 +50,8 @@ Built-in browser
 : Clear the cache, search your browsing history, and manage downloads. On macOS, you can also authorize Qoder to import website sign-in sessions from a supported browser on your Mac.
 Cloud file previews
 : Preview PDF, DOCX, XLSX, and PPTX files in read-only mode directly in cloud tasks.
-QBot task approval
-: When QBot asks to run a task on your computer, approve or decline the request from the card in your chat.
+Qoder Bot task approval
+: When Qoder Bot asks to run a task on your computer, approve or decline the request from the card in your chat.
 Remote device settings
 : With permission from that computer, you can change its remote control and keep-awake settings from your phone.
 Agent chats and discussions
@@ -76,7 +76,7 @@ Knowledge center
 Fixes
 Fixed an issue where a failed attempt to reconnect to an SSH session could interrupt a task the remote host had already accepted.
 Fixed an issue where conflicting changes could prevent you from linking a local folder when saving a project.
-Fixed missing billing links in some messages shown when insufficient credits prevented a connection to a QBot cloud computer.
+Fixed missing billing links in some messages shown when insufficient credits prevented a connection to a Qoder Bot cloud computer.
 Fixed an issue where refreshing a Word document could discard unsaved changes.
 Fixed an issue that could prevent users from previewing or sharing Sites on remote devices.
 ​
