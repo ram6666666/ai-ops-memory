@@ -42,6 +42,35 @@ Qoder Release Notes
 This page lists the release history for Qoder in reverse chronological order. Haven’t downloaded yet?
 Get it now
 ​
+December 10, 2026
+Qoder 0.6.8
+PDF Editor
+Features
+PDF Editor
+: Edit text, add annotations, fill out forms, or sign PDFs on your computer. You can also ask an agent to draft a PDF.
+Prompt polishing
+: Enable prompt polishing in Settings to refine a draft with the selected model. You can edit the result or undo the changes before sending.
+Project and Issue references
+: Type
+@
+in a chat to find and reference a project or Issue you can access. Click the reference to open it.
+Managed SSH
+: Connect to x64 and ARM64 hosts running musl-based Linux distributions such as Alpine Linux.
+Improvements
+Qoder Bot
+: Quote multiple passages in a single follow-up message. You can preview or remove each passage before sending.
+SSH installation and updates
+: Qoder reuses verified components and transfers only missing files. You can track installation progress. Qoder switches to the new version once it passes the connection check.
+Workspace search
+: Find a local workspace by name in global search and start a task there.
+Knowledge bases
+: Pin frequently used knowledge bases for quick access. Your pins are saved per account.
+Fixes
+Fixed an issue that prevented new marketplace skills from installing when many skills were already installed locally.
+Fixed an issue where Excel files still showed unsaved changes after repeated saves.
+Fixed an issue that prevented Windows users from saving some PowerPoint drafts on remote devices.
+Fixed an issue that prevented HarmonyOS devices from connecting to other devices when they came online after startup.
+​
 December 8, 2026
 Qoder 0.6.6
 Cross-Device Collaboration and an Updated Built-in Browser

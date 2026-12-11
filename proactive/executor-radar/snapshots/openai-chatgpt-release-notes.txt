@@ -5,7 +5,19 @@ ChatGPT
 ChatGPT release notes
 ChatGPT release notes
 Review the latest updates and release notes for ChatGPT.
-Updated: 2 hours ago
+Updated: 49 minutes ago
+December 10, 2026
+Shop your ChatGPT Images Designs and Merchandise
+Now you can order custom gifts with designs you create using ChatGPT Images.
+Here’s how:
+Create a new image on
+Instant
+by describing an idea or uploading a photo.
+On mobile, tap the shopping bag in the bottom-left corner of the image ChatGPT creates. On the web, hover over the image and click
+Shop
+. Don’t see the option? Ask “How can I order this?” in the same chat.
+Choose a product, preview your design and add it to your cart. Check out with our partner Fourthwall, who’ll print and ship your gift. You’ll see an estimated delivery date at checkout.
+Ordering is rolling out in the U.S. only. It’s available for new images created in that chat. To use an existing image, upload it or choose it from your Library and ask ChatGPT to recreate it. Not all product types are supported, and we’re working to expand the catalog over time.
 December 9, 2026
 Connect your lab results and find healthcare appointments in ChatGPT
 You can now connect your lab results from Labcorp and Quest Diagnostics to Health in ChatGPT to see how they’ve changed over time or prepare questions for your next doctor’s visit. Open Health in ChatGPT to connect your lab results. Learn more about

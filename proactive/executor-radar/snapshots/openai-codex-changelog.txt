@@ -353,6 +353,8 @@ Home
 Training
 Agents API
 GPT-Live
+Decisions API
+Security and Guardrails
 Overview
 Plugins
 Sign in with ChatGPT
@@ -881,6 +883,197 @@ August 2025
 June 2025
 May 2025
 December 2026
+2026-12-11
+Codex CLI
+0.177.0
+$
+npm
+install
+-g
+@openai/codex@0.177.0
+View details
+New Features
+Search installed ChatGPT plugins with
+/plugins
+in Cloud and mention them using autocomplete. (
+#66558
+,
+#66567
+,
+#66589
+)
+Switch between conversations, side chats, and Command Center tasks while preserving live output and editor state. (
+#66555
+,
+#66565
+,
+#66586
+,
+#66599
+)
+Use numeric counts such as
+3w
+and
+2dd
+in Vim mode, alongside new
+P
+,
+X
+, and
+S
+bindings. (
+#66562
+,
+#66588
+)
+View automation review cards and task statuses in Dot conversations. (
+#66536
+)
+Export OpenTelemetry signals through your managed gateway using existing credentials. (
+#66513
+)
+Bug Fixes
+Ensure steering messages sent during automatic compaction reach the next model request. (
+#66531
+)
+Preserve plugin mentions when recalling, editing, and resubmitting prompts. (
+#66559
+)
+Allow five minutes for loading project instructions, preventing premature timeouts on slow environments. (
+#66604
+)
+Prevent hook-controlled shell and patch arguments from leaking into model metadata. (
+#66517
+)
+Preserve sandbox protections for workspace metadata when resuming workers. (
+#66576
+)
+Fix copied clipboard contents disappearing on OpenBSD. (
+#66545
+)
+Changelog
+Full Changelog:
+rust-v0.176.0...rust-v0.177.0
+#66513
+Export OpenTelemetry signals through the managed gateway
+@abhinav-oai
+#66514
+Keep the
+never
+approval warning when network access is restricted
+@goodman-oai
+#66517
+Omit hook-controlled shell and patch arguments from model metadata
+@Aismit
+#66519
+Bound MCP tool call arguments and errors in paginated history
+@owenlin0
+#66521
+Test TUI status line reflow and rendering across resizes
+@joesavona
+#66522
+Add visual fixtures for the TUI's UI Tree renderer
+@joesavona
+#66523
+Add visual reviews and regeneration for UI Tree fixtures
+@joesavona
+#66524
+Compare UI Tree fixture captures against verified baselines
+@joesavona
+#66527
+Expand UI tree renderer test coverage
+@joesavona
+#66528
+Expand UI Tree visual regression coverage
+@joesavona
+#66529
+Check UI Tree fixtures against pinned React layouts
+@joesavona
+#66530
+Allow hosts to restrict tools per model step
+@cazhang-oai
+#66531
+Send queued steers in the first request after auto-compaction
+@dkovalenko-oai
+#66532
+Carry the source turn's cyber access program into composer predictions
+@jamy-OAI
+#66536
+Show automation review cards in Dot conversations
+@fcoury-oai
+#66540
+Verify the file path in the Kitty pet rendering test
+@dylan-hurd-oai
+#66541
+Wait for model startup in TUI session and steer tests
+@dylan-hurd-oai
+#66542
+Disable system proxy fallback in TUI analytics tests
+@dylan-hurd-oai
+#66545
+Keep native clipboard contents available on OpenBSD
+@fcoury-oai
+#66547
+Include a local environment in MCP interaction tests
+@dylan-hurd-oai
+#66548
+Set the MCP server working directory in tool scenario tests
+@dylan-hurd-oai
+#66550
+Skip MCP server lookup for skills without MCP dependencies
+@won-openai
+#66553
+Stabilize CLI and TUI startup tests
+@dylan-hurd-oai
+#66555
+Keep live TUI thread views when switching conversations
+@bc-openai
+#66558
+Add an account plugin catalog for the Cloud picker
+@bc-openai
+#66559
+Preserve plugin mentions across Codex TUI submission and recall
+@bc-openai
+#66562
+Support numeric counts in TUI Vim mode
+@bc-openai
+#66565
+Keep live TUI thread views for side chats
+@bc-openai
+#66567
+Enable mentions for installed plugins in Codex Cloud
+@bc-openai
+#66576
+Preserve sandbox metadata protections when resuming workers
+@viyatb-oai
+#66580
+Defer current-time tool discovery in Code Mode
+@dylan-hurd-oai
+#66586
+Keep live TUI task views across Command Center switches
+@bc-openai
+#66588
+Add Vim normal-mode bindings for
+P
+,
+X
+, and
+S
+@bc-openai
+#66589
+Show installed ChatGPT plugins in Cloud
+/plugins
+@bc-openai
+#66597
+Include steering inputs and attachments in turn metadata
+@btraut-openai
+#66599
+Reuse live Cloud threads when switching views in the TUI
+@bc-openai
+#66604
+Give project instruction loading five minutes before timing out
+@jif-oai
+Full release on Github
 2026-12-09
 Codex CLI
 0.175.0
@@ -16314,168 +16507,4 @@ Add cancellation for native user-verification RPCs
 Rename thread artifacts to attachments in the state database
 @copyberry
 #43930
-Avoid Windows sandbox setup for irrelevant proxy port changes
-@copyberry
-#43934
-Track voice session lifecycle metrics in the TUI
-@copyberry
-#43936
-Stabilize subagent and unified exec test fixtures
-@copyberry
-#43937
-Tag TUI startup metrics with terminal and multiplexer categories
-@copyberry
-#43939
-Add executor-context filesystem permission helpers
-@copyberry
-#43942
-Show worktree owner details and add confirmed deletion
-@copyberry
-#43943
-Gate new turn submissions on host shutdown admission
-@copyberry
-#43947
-Surface MCP reconnect signals when expired OAuth tokens cannot refresh
-@copyberry
-#43948
-Show configured app-server updater settings in doctor
-@copyberry
-#43949
-Add transactional thread attachment mutations to the state runtime
-@copyberry
-#43950
-Keep app-server thread RPCs active until delegated work completes
-@copyberry
-#43953
-Preserve per-image generation IDs in image generation analytics
-@copyberry
-#43954
-Cache protected shell snapshots and harden capture cleanup
-@copyberry
-#43956
-Increase the TUI thread capability test stack to 12 MiB
-@copyberry
-#43959
-Gate new app-server work during graceful shutdown
-@copyberry
-#43961
-Use curly apostrophes in protocol error messages
-@copyberry
-#43966
-Heap-allocate the resume future in the legacy history test
-@copyberry
-#43983
-Bundle signed voice resources in macOS releases
-@copyberry
-#43994
-Clear stale transcript history when switching threads
-@copyberry
-#44002
-Encapsulate executed tool call metadata recording
-@copyberry
-#44025
-Refresh workspace lockfile before building macOS voice releases
-@copyberry
-#44027
-Support image attachments in agents overview background tasks
-@copyberry
-#44028
-Add AWS credential export commands for Amazon Bedrock
-@copyberry
-#44032
-Generate Python SDK types from repository app-server schemas
-@copyberry
-#44038
-Handle copied credentials in the broker and shell snapshots
-@copyberry
-#44040
-Harden credential handling in shell snapshots and replay
-@copyberry
-#44043
-Use
-StartThreadOptions
-across thread fork APIs
-@copyberry
-#44049
-Extract credential broker environment and registry helpers
-@copyberry
-#44053
-Test Python SDK against the built CLI and installed runtime
-@copyberry
-#44055
-Gate Python SDK publishing on runtime availability and verify PyPI files
-@copyberry
-#44056
-Add configurable credential providers to the network proxy
-@copyberry
-#44060
-Raise Guardian's action review limit to 200,000 bytes
-@copyberry
-#44061
-Build Python SDK artifacts before publishing the runtime
-@copyberry
-#44062
-Fix voice runtime release builds and packaging
-@copyberry
-#44066
-Extend configured credential brokerage to embedded aliases
-@copyberry
-#44067
-Publish Python packages after stable CLI releases
-@copyberry
-#44068
-Preserve credential broker destinations across environment filtering
-@copyberry
-#44070
-Reject empty audio payloads in data URLs
-@copyberry
-#44072
-Support configured credential providers across shell snapshots
-@copyberry
-#44077
-Refactor credential-broker tunnel protocol detection
-@copyberry
-#44080
-Make staged macOS voice runtimes writable before packaging
-@copyberry
-#44084
-Expose Python SDK history selection and per-turn options
-@copyberry
-#44086
-Add untrusted external messages to the Python SDK
-@copyberry
-#44089
-Support credential brokering in plaintext HTTP tunnels
-@copyberry
-#44101
-Handle empty voice arguments in macOS release packaging
-@copyberry
-#44121
-Reuse MCP bindings while cached servers remain dormant
-@copyberry
-#44138
-Coordinate rollout compression with active thread writers
-@copyberry
-#44164
-Add Guardian context cost and request token telemetry
-@copyberry
-#44166
-Add aggregate budget enforcement for Guardian context
-@copyberry
-#44175
-Attach compressed rollouts to diagnostic reports as JSONL
-@copyberry
-#44176
-Reduce TUI stack usage during session transitions
-@copyberry
-#44181
-Use explicit histogram buckets for Guardian context metrics
-@copyberry
-#44183
-Release persistent writers when session startup is cancelled
-@copyberry
-#44198
-Preserve voice indicator styles during composer sparkle effects
-@copyberry
-#44200
-Use captured step settings when building model c
+Avoid Windows sandbox setup for irrelevant proxy p
