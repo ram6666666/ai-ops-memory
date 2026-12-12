@@ -42,6 +42,20 @@ Qoder Release Notes
 This page lists the release history for Qoder in reverse chronological order. Haven’t downloaded yet?
 Get it now
 ​
+December 11, 2026
+Qoder 0.6.9
+Everyday Polish
+Improvements
+Custom team models
+: Changes to the names and available context lengths of models you’ve added now apply automatically, without manual confirmation.
+Adding models
+: If the team model list fails to load, you can retry in the same dialog. Your saved settings are preserved, and you can still add personal models manually.
+Fixes
+Fixed an issue that caused the
+@
+menu in the home screen input box to flicker or jump back to recent items during a background refresh.
+Fixed an issue where the “Cloud connection” label appeared in the wrong language when adding a custom model.
+​
 December 10, 2026
 Qoder 0.6.8
 PDF Editor

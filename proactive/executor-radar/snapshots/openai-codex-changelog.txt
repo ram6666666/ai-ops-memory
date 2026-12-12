@@ -105,7 +105,7 @@ Overview
 Home
 Get started
 Quickstart
-Using GPT-6.2
+Using GPT-6.3
 Key concepts
 API credits for ChatGPT subscribers
 Core concepts
@@ -116,9 +116,12 @@ Background mode
 Streaming
 WebSocket mode
 Mid-turn steering
+Persistent reasoning
 Multi-agent
 Webhooks
 File inputs
+Audio understanding
+Video understanding
 Compaction
 Counting tokens
 SDKs and CLI
@@ -251,6 +254,7 @@ Apply Patch
 Code interpreter
 Media
 Image generation
+Video understanding
 Overview
 GPT-Live
 Getting started
@@ -277,6 +281,7 @@ WebSockets
 Telephony and SIP
 Server-side controls
 Audio processing
+Audio understanding
 File transcription
 Live transcription
 Live translation
@@ -765,11 +770,11 @@ Docs
 Showcase
 All posts
 Recent
+Evaluating and tuning GPT-Live conversations with Audio Understanding
 Production monitoring with Codex
 Building security review into your SDLC with Codex Security
 How I stay in the flow with Ultrafast
 Time awareness and async input for personal agents
-Prompting GPT-Live for languages and regional accents
 Topics
 General
 API
@@ -883,6 +888,53 @@ August 2025
 June 2025
 May 2025
 December 2026
+2026-12-11
+Codex CLI
+0.177.3
+$
+npm
+install
+-g
+@openai/codex@0.177.3
+View details
+New Features
+GPT-6.3 Astra is now the default model in the bundled catalog and is available on Amazon Bedrock and Google Vertex AI. (
+#67276
+)
+Bug Fixes
+Hide unsupported Persistent reasoning options on Bedrock and Vertex AI, and Fast mode on Vertex AI. (
+#67276
+)
+Changelog
+Full Changelog:
+rust-v0.177.1...rust-v0.177.3
+Full release on Github
+2026-12-11
+Codex CLI
+0.177.1
+$
+npm
+install
+-g
+@openai/codex@0.177.1
+View details
+Changelog
+Full Changelog:
+rust-v0.177.0...rust-v0.177.1
+Full release on Github
+2026-12-11
+Codex CLI
+0.176.1
+$
+npm
+install
+-g
+@openai/codex@0.176.1
+View details
+Changelog
+Full Changelog:
+rust-v0.176.0...rust-v0.176.1
+Full release on Github
 2026-12-11
 Codex CLI
 0.177.0
@@ -1074,6 +1126,52 @@ Reuse live Cloud threads when switching views in the TUI
 Give project instruction loading five minutes before timing out
 @jif-oai
 Full release on Github
+2026-12-10
+Codex app
+26.1209
+New features
+Choose
+Collapse all projects
+from the
+Projects
+menu in the sidebar to hide the chats under each project and keep the project names visible.
+In
+Code Review
+, open
+Sidebar display options
+and turn on
+Recents
+to revisit pull requests you’ve opened.
+To see test file changes without expanding each diff, turn off
+Collapse test files by default
+in the pull request’s diff options or in
+Settings > Code Review
+.
+In a ChatGPT draft, select text and paste a URL to turn the selection into a link.
+Performance improvements and bug fixes
+If you leave a new comment unfinished under
+Summary > Activity
+, your draft reappears when you return to that pull request with the same account.
+When you browse a site in the app and the site reports unsaved changes, the browser asks whether you want to leave the page.
+Fixed copy and paste shortcuts in the integrated terminal on Windows and Linux with Cyrillic keyboard layouts.
+If a steering message fails to send or stalls, it reappears in the message queue.
+Codex warns you if a worktree checkout may be incomplete and keeps the last good snapshot.
+On Windows, the app waits for Codex to restart before reporting that sandbox setup is complete.
+2026-12-10
+ChatGPT for iOS
+1.2026.336
+New features
+Use
+Read Aloud
+on completed replies in Cloud tasks and on paired computers signed in with ChatGPT.
+Share files directly from the file viewer.
+Search for Cloud computers and saved environments in the environment picker.
+Improvements and bug fixes
+Saved chats open sooner, and Cloud transcripts recover missing messages in order after reconnecting.
+Remote chats stay visible while the app reconnects to your computer.
+Retrying a prompt that didn’t send keeps your unsent draft.
+Attach photos to Cloud tasks without a saved environment.
+Change badges on paired hosts count staged, unstaged, and untracked changes in the selected worktree.
 2026-12-09
 Codex CLI
 0.175.0
@@ -1772,6 +1870,58 @@ Drain pending mouse reports on exit when startup DA1 times out
 Show clearer file preview messages in the TUI sidebar
 @fcoury-oai
 Full release on Github
+2026-12-08
+Codex app
+26.1204
+This update shipped on December 8 for macOS and Linux. Windows followed in a separate Microsoft Store rollout.
+New features
+In pull request comments, see which lines a reviewer suggests replacing or deleting. You can copy the suggested replacement.
+For a file from an SSH project, choose
+Download a copy
+in the
+Open
+menu to save it to your computer’s Downloads folder.
+When automatic review ends a turn after repeated denials, Codex shows the last blocked action and its reason when available, along with ways to continue.
+Admins can
+block local Codex sessions
+on a managed device. They can also
+disable desktop pets or just pet creation
+.
+Performance improvements and bug fixes
+Using
+Find
+in a PDF preview keeps your chat search intact.
+Pressing the close shortcut twice in quick succession no longer closes the app window after you close a browser tab.
+If you switch checkouts while confirming
+Revert
+or
+Delete
+, the app asks you to cancel and try again in the new checkout.
+When downloads from the same site start at once, the browser applies your saved decision without asking again for each file.
+On Windows,
+Save As
+defaults to the original file type when you download a document or image.
+2026-12-04
+Codex app
+26.1201
+New features
+Turn
+Spell check
+on or off in
+Settings > Appearance > Advanced
+to control whether the app underlines misspelled words in your drafts.
+When approving a browser download, choose
+Allow for this site
+to allow future downloads from that site in all chats. If you choose to allow downloads from all sites, the app asks you to confirm. Blocked sites stay blocked.
+Performance improvements and bug fixes
+If a fork still uses an archived chat’s history, the app explains why you can’t delete the original chat yet.
+The integrated terminal keeps your place when you scroll back as new output arrives.
+When you restore a worktree, the app shows progress as Git checks out your files.
+When you fork a chat into a new worktree, Codex no longer copies nested worktrees along with your changes.
+When you compare a linked worktree with the default branch,
+Review
+uses the remote branch even if a local branch has the same name.
+Fixed an issue that could prevent the Windows app from starting with a profile created in Windows Subsystem for Linux (WSL).
 2026-12-04
 Codex CLI
 0.174.0
@@ -3758,7 +3908,62 @@ Keep Cloud threads current in the Agents overview
 Define the startup OAuth protocol for config servers
 @arnavpatidar-OAI
 Full release on Github
+2026-12-01
+Codex app
+26.1123
+New features
+View a GitHub pull request’s labels in
+Code Review
+. If you have permission to edit them, you can search the repository’s labels and add or remove them without leaving the app.
+In
+Settings > Keyboard shortcuts > Navigation
+, choose a group of numbered shortcuts for tabs or chats. Select
+Customize
+to change individual shortcuts.
+On macOS and Windows, open
+Settings > General
+and turn on
+Update app when idle
+to let the app restart and install updates while your computer is idle. This option requires in-app updates.
+With the December 2 updates,
+your dot’s
+Activity
+panel
+groups tasks by the day of their latest update. You can filter by status and hide scheduled tasks.
+Performance improvements and bug fixes
+Find matches in earlier messages while Codex is still writing its reply.
+If a refresh fails in
+Review
+, the previous diff stays visible until you refresh again.
+Use the mouse wheel to scroll through attachments in the message box or tabs in the side panel.
+2026-12-01
+ChatGPT for iOS
+1.2026.328
+New features
+Create and edit Codex Cloud environments on iOS where available. Choose a saved environment or select a starting folder on a registered Cloud computer.
+Cloud side chats stay saved so you can reopen them from the original task.
+Choose a model and project in the
+Ask Codex
+shortcut.
+Improvements and bug fixes
+Codex task links in replies open in the app rather than Safari.
+The manual pairing screen opens with the keyboard ready and all eight code cells visible.
+The file picker explains when an attachment is too large and returns you to your draft.
+Fixed unpinned chats reappearing in
+Pinned
+after relaunch and the cursor moving while you type a follow-up.
 November 2026
+2026-11-25
+ChatGPT for iOS
+1.2026.321
+New features
+Choose whether Recents shows all Codex chats, only chats you sent from this device, or none.
+Copy links directly from messages in a task.
+Improvements and bug fixes
+Pulling to refresh starts loading tasks from connected computers sooner. Pinned chats and custom sections keep their order as the list reloads.
+Fixed duplicate prompts in Cloud tasks and inline images overlapping transcript text.
+The open task stays in place when you rotate your device.
+Fixed a crash when opening the Codex sidebar on early iOS 27.2 betas.
 2026-11-24
 Codex CLI
 0.172.0
@@ -4124,6 +4329,7 @@ When you open another Markdown file, the editor remembers whether you last used 
 Performance improvements and bug fixes
 On Windows, branch reviews now count changed files and lines correctly when many files have long paths.
 Fixed an issue that prevented some HTML files with large embedded images or videos from opening in preview.
+The November 24 update keeps your steering messages visible and in order in local chats, even if a safety check stops the reply.
 2026-11-20
 Codex CLI
 0.171.0
@@ -5280,6 +5486,7 @@ The subagent indicator counts only agents that are still working or waiting. Ope
 Subagents
 from the task menu to revisit finished agents and see which model and reasoning level each used.
 Task search dismisses the keyboard when you open a result. Collapsed task list sections stay collapsed on iPhone.
+In 1.2026.315, the task list and composer suggestions refresh with fewer slowdowns.
 Fixed the composer becoming unresponsive after opening a task from a completion notification.
 Fixed transcripts jumping when reopening a task or returning to the app, and crashes when scrolling past or expanding inline videos.
 Follow-ups no longer get stuck in the queue because an earlier turn still appears active.
@@ -16201,310 +16408,4 @@ Added Touch ID verification for MCP requests in local TUI sessions on supported 
 )
 Added configurable daemon update schedules and
 codex app-server daemon update
-; saved threads and active goals can recover after daemon restarts. (
-#43542
-,
-#43562
-,
-#44314
-)
-Amazon Bedrock can now obtain AWS credentials from configured commands, with caching, expiration-based refresh, and authentication recovery. (
-#44028
-)
-Bug Fixes
-Accepted prompts are now saved even when compaction fails before a turn starts. (
-#44487
-)
-Fixed missed tmux resizes, transcript viewport restoration, and stale history appearing after switching threads. (
-#43603
-,
-#43889
-,
-#43994
-)
-MCP servers now report expired OAuth credentials accurately and provide reconnect guidance when token refresh fails. (
-#43947
-,
-#44359
-)
-Automatic approval reviews now preserve complete actions and authorization evidence more reliably, retry transient failures, and distinguish review failures from unsafe-action findings. (
-#44482
-,
-#44569
-,
-#44570
-)
-Switching accounts now invalidates remote-control sessions, cached WebSocket state, and model catalogs belonging to the previous identity. (
-#43906
-,
-#44341
-,
-#44489
-)
-Blocked Windows-process escapes from restricted WSL sandboxes and hardened brokered shell snapshots against credential exposure. (
-#44286
-,
-#43909
-,
-#44040
-)
-Chores
-Aligned Python SDK and runtime publishing with stable CLI releases, using matching versions and verifying runtime assets before SDK publication. (
-#44067
-)
-Changelog
-Full Changelog:
-rust-v0.154.0...rust-v0.155.0
-#43521
-Preserve standalone release pins during daemon updates
-@copyberry
-#43524
-Restrict MCP user verification and add workspace-scoped identity
-@copyberry
-#43527
-Discount an approval's own code-mode wrapper from Guardian score lag
-@copyberry
-#43529
-Ensure the standalone updater runs on managed daemon starts
-@copyberry
-#43533
-Fix jemalloc tools and compiler flags for Bazel musl builds
-@copyberry
-#43534
-Preserve Guardian context sections and share planned-action rendering
-@copyberry
-#43538
-Move Guardian permission context into the shared section registry
-@copyberry
-#43540
-Preserve the multi-agent version when forking at a turn cutoff
-@copyberry
-#43542
-Make app-server daemon automatic updates configurable
-@copyberry
-#43545
-Preserve fork runtime versions without loading full model context
-@copyberry
-#43547
-Add user-verification provider abstractions and RPC adapters
-@copyberry
-#43552
-Record the launched app-server executable identity in PID files
-@copyberry
-#43558
-Show completion timestamps after successful TUI turns
-@copyberry
-#43562
-Add an explicit app-server daemon update command
-@copyberry
-#43568
-Wire app-server user verification RPCs to the native provider
-@copyberry
-#43570
-Manage synchronous Guardian reviewers through the thread manager
-@copyberry
-#43572
-Make the managed app-server shutdown grace period configurable
-@copyberry
-#43576
-Group adjacent computer actions in the TUI
-@copyberry
-#43581
-Add live WebRTC voice conversations to the TUI
-@copyberry
-#43584
-Remove a stale transcript field assignment from the TUI
-@copyberry
-#43595
-Centralize bounded Guardian review evidence in guardian-context
-@copyberry
-#43597
-Move trusted tool metadata into shared Guardian context
-@copyberry
-#43599
-Move trusted skill evidence into the Guardian context registry
-@copyberry
-#43601
-Move Guardian image selection into shared context sections
-@copyberry
-#43602
-Move Guardian REPL evidence rendering into the shared context registry
-@copyberry
-#43603
-Recover missed tmux resize notifications in the TUI
-@copyberry
-#43604
-Exclude base instructions from the bundled model catalog
-@copyberry
-#43619
-Add a stable TUI/app-server version comparison helper
-@copyberry
-#43621
-Add worktree classification to thread telemetry
-@copyberry
-#43622
-Warn when the connected Codex service is older than the CLI
-@copyberry
-#43624
-Add macOS user verification with Secure Enclave signing
-@copyberry
-#43645
-Expand TUI regression coverage for realtime voice conversations
-@copyberry
-#43651
-Add voice mute shortcut and recording activity indicators
-@copyberry
-#43656
-Animate live voice transcripts with split-flap tiles
-@copyberry
-#43676
-Style spoken prompts and link workspace files in voice transcripts
-@copyberry
-#43683
-Move voice controls into a dedicated composer strip
-@copyberry
-#43690
-Make the voice mute shortcut configurable in the TUI
-@copyberry
-#43695
-Stabilize realtime voice meter sampling across redraws
-@copyberry
-#43698
-Make older app-server notices configurable in the TUI
-@copyberry
-#43699
-Preserve split-flap animation state when voice transcripts scroll
-@copyberry
-#43702
-Add a TUI user verification prompt component
-@copyberry
-#43704
-Disable clock synchronization in the voice audio sink
-@copyberry
-#43708
-Add TUI request bookkeeping for user verification
-@copyberry
-#43712
-Enable MCP user verification in the TUI
-@copyberry
-#43715
-Enable user verification for the bundled TUI on supported devices
-@copyberry
-#43790
-Limit app-server storage metrics to session directories
-@copyberry
-#43795
-Pin request reasoning effort while configuration overrides are active
-@copyberry
-#43796
-Preserve reasoning effort through compaction and reset it on success
-@copyberry
-#43797
-Add configurable memory versions with isolated storage
-@copyberry
-#43798
-Batch non-user history eviction to preserve Guardian transcript deltas
-@copyberry
-#43799
-Prioritize human evidence in memory v2 extraction
-@copyberry
-#43800
-Add summary-only extraction for memory v2
-@copyberry
-#43805
-Centralize Guardian context composition
-@copyberry
-#43806
-Centralize Guardian transcript policy in context profiles
-@copyberry
-#43808
-Move v2 extraction chunking into the memory writer
-@copyberry
-#43813
-Add dedicated memory v2 consolidation and read prompts
-@copyberry
-#43827
-Add memory dual writing and v2 readiness reporting
-@copyberry
-#43842
-Wait for parent idle before rollback in guardian fork tests
-@copyberry
-#43844
-Add staged enterprise OIDC login and coordinated logout
-@copyberry
-#43846
-Include completed commentary in the
-/copy
-picker
-@copyberry
-#43848
-Preserve runtime workspace roots across thread resume
-@copyberry
-#43853
-Add canonical permission translation for MXC execution requests
-@copyberry
-#43870
-Close MCP stderr readers on client teardown
-@copyberry
-#43873
-Handle undefined values before JSON serialization in code mode
-@copyberry
-#43876
-Detach Unix hook commands from the controlling terminal
-@copyberry
-#43884
-Close active network proxy connections on teardown
-@copyberry
-#43889
-Fix transcript viewer restoration and half-page scrolling
-@copyberry
-#43894
-Preserve thread identity in code-mode tool dispatch traces
-@copyberry
-#43895
-Preserve
-__oailb
-routing cookies in ChatGPT HTTP clients
-@copyberry
-#43897
-Persist provider and auth identity with model catalog caches
-@copyberry
-#43900
-Propagate Apps tool refreshes to existing threads
-@copyberry
-#43903
-Extract Windows deny-read glob scan planning into protocol
-@copyberry
-#43906
-Scope model catalog caches to the current provider and auth identity
-@copyberry
-#43907
-Preserve complete shell snapshot exports through filtering and replay
-@copyberry
-#43909
-Protect shell snapshots when credential brokerage is enabled
-@copyberry
-#43912
-Keep Guardian reviewers on summary-based compaction
-@copyberry
-#43913
-Add tracing for project instructions and filesystem sandbox operations
-@copyberry
-#43915
-Remove the repository devcontainer configurations
-@copyberry
-#43918
-Expose the queued event count on
-CodexThread
-@copyberry
-#43921
-Show streaming reasoning summaries in the TUI status row
-@copyberry
-#43925
-Add cancellation for native user-verification RPCs
-@copyberry
-#43927
-Rename thread artifacts to attachments in the state database
-@copyberry
-#43930
-Avoid Windows sandbox setup for irrelevant proxy p
+; saved threads and active goals can recover aft
