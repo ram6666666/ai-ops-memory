@@ -888,6 +888,19 @@ August 2025
 June 2025
 May 2025
 December 2026
+2026-12-12
+Codex CLI
+0.177.4
+$
+npm
+install
+-g
+@openai/codex@0.177.4
+View details
+Changelog
+Full Changelog:
+rust-v0.177.3...rust-v0.177.4
+Full release on Github
 2026-12-11
 Codex CLI
 0.177.3
@@ -16399,13 +16412,4 @@ Added task hiding, archiving, and deletion in the agents overview, plus worktree
 ,
 #44433
 )
-Added Touch ID verification for MCP requests in local TUI sessions on supported Macs. (
-#43624
-,
-#43712
-,
-#43715
-)
-Added configurable daemon update schedules and
-codex app-server daemon update
-; saved threads and active goals can recover aft
+Added Touch ID verification for MCP requests in local TUI sessions on supported M
