@@ -79,6 +79,7 @@ reasoning_effort
 realtime
 prompt caching
 Primary navigation
+Home
 API
 ChatGPT
 Docs
@@ -482,8 +483,8 @@ Overview
 Home
 Get started
 Quickstart
-Use ChatGPT
-Get started with Work
+Get started with ChatGPT
+Use ChatGPT for work
 Meet dots
 Import from another agent
 Foundations
@@ -522,6 +523,7 @@ Codex Micro
 Capabilities
 Browser
 Computer use
+Skydive
 Voice
 Composer Predictions
 Plugins
@@ -693,7 +695,7 @@ Roll out a gateway
 ChatGPT EDU
 Education plans
 Higher education setup
-ChatGPT Work
+ChatGPT
 Overview
 Cloud security
 Local security
@@ -748,6 +750,19 @@ Sales
 Life Sciences
 Education
 Home
+Courses
+Walkthroughs
+Training by role
+Business users
+Builders
+Admins
+Training by product
+ChatGPT
+Codex
+Dots
+Sites
+API Platform
+Home
 Videos
 Showcase
 OpenAI Academy
@@ -770,11 +785,11 @@ Docs
 Showcase
 All posts
 Recent
+Building a photorealistic browser game with GPT-6.3 Astra
 Evaluating and tuning GPT-Live conversations with Audio Understanding
 Production monitoring with Codex
 Building security review into your SDLC with Codex Security
 How I stay in the flow with Ultrafast
-Time awareness and async input for personal agents
 Topics
 General
 API
@@ -834,8 +849,8 @@ Ask AI
 Home
 Get started
 Quickstart
-Use ChatGPT
-Get started with Work
+Get started with ChatGPT
+Use ChatGPT for work
 Meet dots
 Import from another agent
 Foundations
@@ -888,6 +903,19 @@ August 2025
 June 2025
 May 2025
 December 2026
+2026-12-14
+Chat and Work are now in one place
+You can now ask a question, create a file, and take action on the web in the same ChatGPT conversation. Start on
+Instant
+and let ChatGPT switch to higher reasoning for complex tasks, or select the model name in the message box to choose a level yourself.
+The update is rolling out on the web, desktop, and mobile for Plus, Pro, and Business users. On these plans, ChatGPT and Codex now share a usage allowance. Text replies on Instant don’t count toward it.
+See what’s changing in ChatGPT
+.
+2026-12-14
+Skydive in the ChatGPT desktop app for Mac
+Use
+Skydive
+to control your Mac by voice or text and steer ChatGPT as it works.
 2026-12-12
 Codex CLI
 0.177.4
@@ -16376,40 +16404,4 @@ Full release on Github
 Codex app
 26.915
 Performance improvements and bug fixes
-Fixed WSL terminals opening in the wrong Linux distribution or project folder.
-Fixed adding WSL project folders, including folders on mapped drives.
-Updated sign-in screens to show only the methods allowed by your organization’s policy.
-2026-09-17
-Codex CLI
-0.155.0
-$
-npm
-install
--g
-@openai/codex@0.155.0
-View details
-New Features
-Added experimental
-/voice
-conversations with live transcripts and microphone controls on supported builds, enabled through
-/experimental
-. (
-#43581
-,
-#43651
-,
-#44331
-)
-The TUI now shows live reasoning summaries in the status row and completion timestamps after successful turns. (
-#43558
-,
-#43921
-)
-Added task hiding, archiving, and deletion in the agents overview, plus worktree ownership details and confirmed deletion of clean managed worktrees. (
-#43942
-,
-#44424
-,
-#44433
-)
-Added Touch ID verification for MCP requests in local TUI sessions on supported M
+Fixed WSL terminals opening in the wrong Linux d
