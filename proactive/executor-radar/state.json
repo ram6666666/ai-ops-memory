@@ -4,29 +4,29 @@
     "claude-code-feed": {
       "baseline_at": "2026-09-03T01:07:07+00:00",
       "content_type": "text/plain; charset=utf-8",
-      "last_changed_at": "2026-12-15T05:03:54+00:00",
-      "sha256": "83404f719a8067a161d01f9f697e5c4d8fc9c81642ca2d4574441809662ba506",
+      "last_changed_at": "2026-12-16T03:43:26+00:00",
+      "sha256": "39d3772e238aa2ef0128d25cd7236184a0adfe49ebeeabff460701269db4a6d5",
       "url": "https://raw.githubusercontent.com/anthropics/claude-code/main/feed.xml"
     },
     "kimi-work-release-notes": {
       "baseline_at": "2026-09-03T01:07:07+00:00",
       "content_type": "text/html; charset=utf-8",
-      "last_changed_at": "2026-12-12T01:29:59+00:00",
-      "sha256": "d6d631e4d170cf5618d696bff7b36511204406239badf740648d4db11bb4e6ed",
+      "last_changed_at": "2026-12-16T03:43:26+00:00",
+      "sha256": "18ff56e424eabdf4cd075316315d175cf14b9a334a94541d4070fd188377ce2c",
       "url": "https://www.kimi.ai/zh-hans/help/kimi-work/release-notes"
     },
     "openai-chatgpt-release-notes": {
       "baseline_at": "2026-09-28T16:44:39+00:00",
       "content_type": "text/html; charset=utf-8",
-      "last_changed_at": "2026-12-15T05:03:54+00:00",
-      "sha256": "e3aa8203cecf2e02cf67e7bff0b8cd59c880dd77e72738fcf533d2d7932e6330",
+      "last_changed_at": "2026-12-16T03:43:26+00:00",
+      "sha256": "cc444c1fabc8df73005e7a14794937f91417b7796ec1ca66c81a3128364b8f36",
       "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
     },
     "openai-codex-changelog": {
       "baseline_at": "2026-09-28T16:44:39+00:00",
       "content_type": "text/html; charset=utf-8",
-      "last_changed_at": "2026-12-15T05:03:54+00:00",
-      "sha256": "8f0cd11297f7df6376f1192ed5666e0d2c5319eb1717a9fcad99f12b8a2c3fac",
+      "last_changed_at": "2026-12-16T03:43:26+00:00",
+      "sha256": "f8ba75bed42e3c35eb2646a863dc166079955f92f2425f805dbae7e6107a4738",
       "url": "https://help.openai.com/en/articles/11428266-codex-changelog"
     },
     "qoder-release-notes": {

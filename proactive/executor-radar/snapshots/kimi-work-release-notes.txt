@@ -92,6 +92,10 @@ Kimi K2
 支持与文档
 帮助中心
 Kimi Code 文档
+学院
+Kimi Work 入门指南
+Kimi Code 入门指南
+全部教程
 Articles
 AI Agent 详解
 多智能体系统
