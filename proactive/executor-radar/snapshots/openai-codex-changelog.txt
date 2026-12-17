@@ -141,12 +141,6 @@ Terms and policies
 Legacy APIs
 Migrate from Agent Builder
 Migrate from Evals
-Fine-tuning
-Optimization cycle
-Supervised fine-tuning
-Vision fine-tuning
-Best practices
-Graders
 Assistants API
 Migration guide
 Model catalog
@@ -16522,4 +16516,8 @@ Use syntax theme colors for inline code and file paths
 Suppress warnings when skill descriptions are shortened
 @etraut-openai
 #46071
-Add a configurable F8 shortcut for voice conversati
+Add a configurable F8 shortcut for voice conversations
+@etraut-openai
+#46072
+Account for file images in context budgets and Guardian reviews
+@kchai
