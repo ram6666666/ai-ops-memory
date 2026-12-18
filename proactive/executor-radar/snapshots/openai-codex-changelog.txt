@@ -184,6 +184,7 @@ Configuring Agents
 Sessions
 Run and continue sessions
 Events and items
+Outcomes
 Memory and history
 Manage sessions
 Scheduled automations
@@ -382,6 +383,7 @@ Add UI to your MCP server (optional)
 Add events to your MCP server (optional)
 Extensions
 Authenticate users
+Managed authorization
 Build skills
 Package your plugin
 Examples
@@ -626,6 +628,8 @@ Security Review
 Improving the threat model
 Notifications
 FAQ
+Daybreak Red Team
+Quickstart
 Codex Security plugin
 Quickstart
 Run a security scan
@@ -899,6 +903,635 @@ August 2025
 June 2025
 May 2025
 December 2026
+2026-12-17
+Codex CLI
+0.179.0
+$
+npm
+install
+-g
+@openai/codex@0.179.0
+View details
+New Features
+Press
+Ctrl+X
+then
+o
+to hide both sidebars and focus on the conversation without losing your draft. (
+#68006
+)
+Use Vim-style motions to copy transcript text and press
+Enter
+to open links in select mode. (
+#67780
+,
+#67667
+)
+Pin Cloud tasks in the agents overview, with device-local pins available when shared sections are unavailable. (
+#68016
+,
+#68029
+)
+Open files and reveal them in your desktop file manager from the TUI sidebar on macOS and Linux. (
+#68082
+,
+#68294
+)
+Expand individual commands within grouped transcript entries. (
+#68270
+)
+Autocomplete MCP server names when using
+/mcp login
+. (
+#67641
+)
+Bug Fixes
+Require separate approval when retrying a sandboxed command without sandbox restrictions. (
+#67933
+)
+Preserve read-only sandbox restrictions when accessing directories through symlinks. (
+#68036
+)
+Restore MCP tools on subsequent turns after temporary HTTP startup failures. (
+#67948
+)
+Keep mouse-wheel scrolling working when TUI mouse capture is disabled. (
+#67596
+)
+Fix pasting clipboard images that are available only as PNGs in WSL. (
+#67665
+)
+Prevent duplicate or incomplete replies from appearing after reconnecting to Cloud threads. (
+#67796
+,
+#68277
+)
+Documentation
+Refresh the
+$openai-docs
+skill’s model migration and prompting guidance, including how to update reasoning and Fast mode settings. (
+#67984
+)
+Chores
+Bundle a statically linked ripgrep binary for Linux ARM64 so file searches work on Alpine Linux. (
+#68001
+)
+Reduce startup overhead by overlapping Linux accessibility checks and avoiding redundant Git operations. (
+#67550
+,
+#67583
+,
+#67700
+)
+Reuse HTTP connections across model requests to reduce connection setup overhead. (
+#68026
+,
+#68027
+,
+#68028
+)
+Changelog
+Full Changelog:
+rust-v0.178.0...rust-v0.179.0
+#67540
+Retry interrupted model refreshes during initial TUI thread setup
+@etraut-openai
+#67550
+Overlap the Linux reduced-motion lookup with TUI startup
+@fcoury-oai
+#67583
+Reuse the thread's initial Git snapshot in the rollout header
+@chess-oai
+#67596
+Keep wheel scrolling working when TUI mouse capture is disabled
+@etraut-openai
+#67597
+Fix bidirectional text rendering in TUI Markdown headings
+@etraut-openai
+#67617
+Support Vim motions for Command Center navigation in the TUI
+@bc-openai
+#67628
+Tighten automatic approval criteria for TUI changes
+@bc-openai
+#67630
+Keep TUI sidebar titles and resize guides aligned across emoji redraws
+@bc-openai
+#67635
+Preload visible Cloud threads in the TUI agents overview
+@bc-openai
+#67641
+Add server name completion for
+/mcp login
+in the TUI
+@bc-openai
+#67646
+Open Cloud tasks in the TUI editor while they connect
+@bc-openai
+#67661
+Keep TUI model choices available during workspace routing refreshes
+@bc-openai
+#67665
+Support pasting PNG-only clipboard images in WSL
+@bc-openai
+#67667
+Open links with
+Enter
+in transcript select mode
+@bc-openai
+#67680
+Require consent to share Cloud thread history with a report
+@bc-openai
+#67699
+End active TUI voice sessions when Windows goes to sleep
+@bc-openai
+#67700
+Skip unnecessary Git enrichment and hide Git consoles on Windows
+@chess-oai
+#67732
+Handle Linux system sleep during TUI voice sessions
+@bc-openai
+#67735
+Use the live model catalog for managed Guardian reviews
+@ioanbudea-OAI
+#67743
+Handle existing realtime voice calls in the Cloud app-server client
+@bc-openai
+#67745
+Detect system sleep during TUI calls on macOS
+@bc-openai
+#67747
+Keep Cloud voice calls bound to their owning backend and account
+@bc-openai
+#67749
+Use the same side chat archive prompt for
+Ctrl+C
+and
+/archive
+@etraut-openai
+#67780
+Add Vim-style yank motions to TUI transcript select mode
+@bc-openai
+#67791
+Skip empty drives and unrecognized volumes in the MXC sandbox
+@chess-oai
+#67795
+Default SQLite to incremental auto-vacuum on Windows
+@chess-oai
+#67796
+Discard superseded partial replies when reconnecting to Cloud
+@bc-openai
+#67809
+Avoid reloading project files on workspace routing cache hits
+@malsamiri-oai
+#67878
+Show the selected model next to
+/model
+in the TUI slash menu
+@matthieucordier-oai
+#67891
+Test
+Ctrl+D
+response time separately from TUI shutdown
+@jif-oai
+#67898
+Offer TLS 1.3 for Statsig metrics under managed network policies on macOS
+@jif-oai
+#67900
+Preserve the installed apps snapshot after a failed refresh
+@jif-oai
+#67913
+Warn once per client when Statsig metrics exports fail TLS on macOS
+@jif-oai
+#67916
+Clarify how Guardian v3 reviews coordination between agents
+@felixxia-oai
+#67933
+Require fresh approval for command retries outside the sandbox
+@jif-oai
+#67936
+Add an option to auto-close Command Center after switching chats
+@fcoury-oai
+#67948
+Retry transient MCP HTTP startup failures on later turns
+@jif-oai
+#67955
+Defer MCP resource tools for models that opt in
+@dylan-hurd-oai
+#67960
+Pass provider info explicitly to realtime client setup
+@jiahao-oai
+#67963
+Add a local history check to existing realtime call validation
+@jiahao-oai
+#67964
+Stop retrying when an access program requires stronger sign-in
+@igorrybalka-oai
+#67965
+Preserve inherited access programs when helpers lack catalog metadata
+@eagle-oai
+#67966
+Add explicit session isolation for host-supplied instructions
+@Aismit
+#67973
+Support isolated dynamic tools in app-server
+thread/start
+@Aismit
+#67975
+Offer a Daybreak Blue model switch after cyber refusals in the TUI
+@eagle-oai
+#67976
+Use the Windows DNS resolver for network proxy TCP connections
+@chess-oai
+#67977
+Let
+skills.list
+discover host skills without exposing local paths
+@adaley-openai
+#67978
+Reuse unaffected MCP status catalogs when the OAuth store changes
+@jif-oai
+#67979
+Show saved side chat shortcuts only when available in the TUI
+@etraut-openai
+#67980
+Add
+--log-dir
+for direct app-server launches
+@bc-openai
+#67981
+Skip TUI status timer redraws when animations are disabled
+@etraut-openai
+#67983
+Keep TUI side chats from inheriting persistent reasoning effort
+@jif-oai
+#67984
+Update
+$openai-docs
+migration guidance for GPT-6.3 Astra
+@kkahadze-oai
+#67985
+Let users page through long questions in the TUI
+@imac-oai
+#67990
+Enable TUI multi-backend support by default without delaying startup
+@bc-openai
+#67991
+Distinguish MCP servers behind a shared HTTP proxy by upstream URL
+@zeno-oai
+#67995
+Preserve delegated and scheduled prompts in turn summaries
+@btraut-openai
+#67996
+Stop at group starts and list ends in Agent Center section navigation
+@bc-openai
+#67998
+Retry transient GitHub asset download failures when publishing to R2
+@imac-oai
+#68000
+Give idle cloud plugin prewarming a full lookup budget
+@jaychen-openai
+#68001
+Bundle static ripgrep for Linux ARM64
+@seanh-oai
+#68003
+Keep the TUI retry status visible across thread renames and goal refreshes
+@etraut-openai
+#68004
+Keep inline code distinct in Markdown replies on 256-color terminals
+@fcoury-oai
+#68005
+Retry macOS stapler operations on CloudKit ticket lookup disconnects
+@imac-oai
+#68006
+Add a Conversation only shortcut to the TUI
+@fcoury-oai
+#68009
+Repair interrupted thread archives during rollout scans
+@chess-oai
+#68010
+Enable durable read state for agent-created chats
+@yiqian-oai
+#68011
+Refresh the TUI palette when Orca regains focus
+@fcoury-oai
+#68012
+Preserve cached MCP inputs across repeated
+Ready
+reports
+@won-openai
+#68014
+Log timing and HTTP status for Apple Notary submissions
+@imac-oai
+#68015
+Keep the TUI responsive while loading visible cloud threads
+@bc-openai
+#68016
+Support cloud thread pins in the TUI agents overview
+@bc-openai
+#68017
+Report Linux sandbox launch routes and bubblewrap sealing metrics
+@iceweasel-oai
+#68020
+Respect ambiguous character widths in the Windows TUI
+@fcoury-oai
+#68021
+Preview shortcuts by holding modifiers in the TUI keyboard guide
+@bc-openai
+#68023
+Skip unnecessary work when building app and code mode prompts
+@dkovalenko-oai
+#68024
+Keep remote plugin cache writes serialized and bound receipt reads
+@TAFOYA-OAI
+#68026
+Reuse the Responses HTTP connection pool within a turn
+@dkovalenko-oai
+#68027
+Drain chunked SSE bodies after completion to allow connection reuse
+@dkovalenko-oai
+#68028
+Reuse direct HTTP connections on macOS when trust settings match
+@dkovalenko-oai
+#68029
+Support device-local pins for Cloud tasks in the TUI
+@bc-openai
+#68030
+Expose realtime history recovery status on
+CodexThread
+@kchainani-oai
+#68032
+Configure skill tool deferral and description length per model
+@paris-oai
+#68036
+Preserve sandbox restrictions across symlink aliases
+@viyatb-oai
+#68038
+Tag MCP discovery metrics with the session protocol flag and transport
+@tsarlandie-oai
+#68042
+Report remote plugin archive download failures separately from verification
+@caseysilver-oai
+#68043
+Let the standalone network proxy consult a Unix policy socket
+@viyatb-oai
+#68044
+Use the current thread Daybreak setting for automatic goal turns
+@sayan-oai
+#68048
+Control environment context deferral per model
+@anp-oai
+#68050
+Add an animated 2026 Codex recap to the TUI
+@etraut-openai
+#68053
+Include
+originator
+in Responses API client metadata
+@marksteinbrick-oai
+#68057
+Enable live palette notifications in iTerm2 and Herdr panes
+@fcoury-oai
+#68058
+Remove unused Landlock filesystem enforcement from the Linux sandbox
+@ioanbudea-OAI
+#68060
+Park the hidden cursor above the approval footer to avoid IME scrolling
+@etraut-openai
+#68066
+Parse and validate workspace announcements in managed requirements
+@willwang-openai
+#68070
+Support supervised startup of
+codex-network-proxy
+@viyatb-oai
+#68071
+Collect Git metadata with fewer subprocesses
+@dylan-hurd-oai
+#68072
+Encode local plugin mentions as links in TUI prompts
+@bc-openai
+#68079
+Record the launch environment in command execution analytics
+@anorth-oai
+#68082
+Open local files and reveal them in Finder from the macOS TUI sidebar
+@fcoury-oai
+#68087
+Keep tool search available on Codex model catalog misses
+@charliemarsh-oai
+#68091
+Accept hex color styles on Mermaid flowchart nodes
+@etraut-openai
+#68094
+Add environment-scoped credential masking for context text
+@viyatb-oai
+#68097
+Tie the Linux network proxy lifetime to a policy session
+@viyatb-oai
+#68098
+Reuse MCP tool catalogs across turns without retaining live bindings
+@apanasenko-oai
+#68109
+Queue remote Guardian checkpoints before delivering review decisions
+@bromano-oai
+#68111
+Read subagent media attachments through the sender's executor
+@anp-oai
+#68119
+Preserve
+--approve-for-me
+when leaving the resume picker with Esc
+@etraut-openai
+#68147
+Tag executor skill catalog metrics by discovery version
+@TAFOYA-OAI
+#68162
+Use bracketed paste for
+/quit
+in the late DA1 mouse report test
+@jif-oai
+#68167
+Preserve nested
+guardianv2
+settings across boolean overrides
+@ioanbudea-OAI
+#68198
+Separate sandbox denial detection from diagnostic recording
+@ioanbudea-OAI
+#68222
+Generate the fallback thread ID only when the session ID is absent
+@jif-oai
+#68224
+Cache thread ID strings when sorting stage 1 memory outputs
+@jif-oai
+#68225
+Log sandbox violations directly from denials and blocked requests
+@ioanbudea-OAI
+#68227
+Deliver each Guardian v3 inbox post as a separate reviewer input
+@felixxia-oai
+#68229
+Budget Guardian inbox evidence alongside the pending action
+@felixxia-oai
+#68232
+Honor Guardian review input limits and share one omission notice
+@felixxia-oai
+#68237
+Use
+contains
+to deduplicate
+host_executable
+paths
+@jif-oai
+#68238
+Avoid repeated ID scans during realtime handoff cleanup
+@jif-oai
+#68246
+Make Guardian v2 async scoring inherit sync budgeting by default
+@ioanbudea-OAI
+#68252
+Align unified exec start times across Windows sandbox backends
+@iceweasel-oai
+#68258
+Extend the
+gh
+timeout for TUI branch summaries
+@etraut-openai
+#68262
+Use the step context as the single source of turn state for tool calls
+@jif-oai
+#68266
+Skip the installed version check when the TUI reuses a daemon
+@bc-openai
+#68270
+Let users expand individual commands in TUI transcript groups
+@etraut-openai
+#68274
+Allow
+skills.read
+to resolve unlisted skills by exact name
+@adaley-openai
+#68276
+Allow turn-specific MCP config refreshes to defer prewarming
+@TAFOYA-OAI
+#68277
+Retry TUI cloud recovery when history lags behind a live reply
+@bc-openai
+#68281
+Start cloud plugin discovery during child turn startup
+@bromano-oai
+#68283
+Omit interruption markers from inherited V2 child forks
+@rhan-oai
+#68285
+Keep resume thread IDs positional in the TypeScript SDK
+@pakrym-oai
+#68286
+Enable external agent memory import by default
+@aramaraju-oai
+#68289
+Skip automatic gateway browser sign-in when device login is preferred
+@vishnu-oai
+#68291
+Use server-confirmed permissions for fresh TUI threads
+@etraut-openai
+#68292
+Let the app server resolve permissions for new TUI sessions
+@etraut-openai
+#68293
+Preserve non-UTF-8 paths in Linux sandbox mounts
+@viyatb-oai
+#68294
+Enable sidebar file actions on Linux desktops
+@fcoury-oai
+#68297
+Tag local compaction prompts as harness-generated content
+@jif-oai
+#68303
+Preserve custom model slugs in configured Vertex AI catalogs
+@andrewgu-oai
+#68306
+Gate requests by path in the runtime auth test proxy
+@won-openai
+#68307
+Avoid serializing the tool inventory twice for WebSocket requests
+@dkovalenko-oai
+#68308
+Export OTLP exponential histograms alongside fixed-bucket histograms
+@bromano-oai
+#68311
+Expose managed workspace announcements in
+configRequirements/read
+@willwang-openai
+#68315
+Exclude reasoning from the suffix retained after async compaction
+@rka-oai
+#68319
+Let models frame messages retained after async compaction
+@rka-oai
+#68324
+Add native Rex file links to the visible TUI transcript
+@fcoury-oai
+#68325
+Request a background update check for older local daemons on TUI startup
+@etraut-openai
+#68326
+Refresh the automatic TUI theme after color detection on Windows
+@etraut-openai
+#68327
+Defer inline visualization permission checks during TUI history replay
+@bc-openai
+#68335
+Handle oversized and malformed MCP responses with
+rmcp
+3.14.0
+@callie-openai
+#68336
+Pass per-call host data to thread reattach hooks
+@chiam-oai
+#68337
+Enable local Windows text previews in TUI sidebar tabs
+@fcoury-oai
+#68341
+Allow custom titles and dismiss button labels for workspace announcements
+@willwang-openai
+#68345
+Enforce offline Windows sandbox loopback restrictions with WFP
+@chess-oai
+#68346
+Honor loopback IPs and explicit ports in MCP OAuth callbacks
+@chess-oai
+#68347
+Warn once per TUI launch about deprecated
+-c
+overrides
+@bc-openai
+#68348
+List skills across enabled authorities by default
+@adaley-openai
+#68354
+Hide redundant authority labels in the grouped skill catalog
+@adaley-openai
+#68355
+Archive tasks in the background in Agent Command Center
+@bc-openai
+#68356
+Allow one-time HTTP request approval through the proxy policy socket
+@viyatb-oai
+#68357
+Update the managed background server with
+codex update
+@etraut-openai
+#68359
+Pass prepared image metadata to attachment stores
+@bkotsopoulos
+#68365
+Add subagent flags for new local
+codex exec
+threads
+@bc-openai
+Full release on Github
 2026-12-15
 Codex CLI
 0.178.0
@@ -15910,614 +16543,4 @@ Extract Windows sandbox setup and installation storage into the library
 Wire the Windows MXC sandbox into command execution
 @iceweasel-oai
 #45178
-Split Windows sandbox cleanup into preparation and completion phases
-@zm-oai
-#45180
-Extract shared network configuration and environment policy helpers
-@seanh-oai
-#45182
-Validate Windows sandbox token groups before copying SIDs
-@zm-oai
-#45185
-Bind direct tool-call metadata to invocation outputs
-@ningyi-oai
-#45224
-Register Windows desktop uninstall ownership before sandbox setup
-@chess-oai
-#45248
-Use captured step settings for request metadata and tool hooks
-@abhinav-oai
-#45255
-Open new sessions directly from the command center
-@etraut-openai
-#45262
-Route pastes into the active history search query
-@charliemarsh-oai
-#45271
-Preserve terminal scrollback when growing the TUI viewport
-@fcoury-oai
-#45276
-Add worktree session creation to the agents overview
-@etraut-openai
-#45312
-Extract Windows sandbox configuration preparation into a helper
-@seanh-oai
-#45345
-Publish opt-in provisioned macOS packages with Rust releases
-@riley-oai
-#45399
-Cancel code mode timer tasks when cleared or the cell finishes
-@jif-oai
-#45409
-Add session and originating window IDs to MCP request metadata
-@jif-oai
-#45413
-Invalidate Guardian review sessions after parent history resets
-@jif-oai
-#45417
-Extract guardian transcript selection into
-guardian-context
-@felixxia-oai
-#45418
-Extract Guardian conversation bookkeeping into the reviewer crate
-@felixxia-oai
-#45420
-Extract Guardian sampler execution into a dedicated module
-@felixxia-oai
-#45428
-Avoid cloning MCP server status snapshot data
-@charliemarsh-oai
-#45439
-Share tool output schemas and defer MCP envelope construction
-@charliemarsh-oai
-#45440
-Share Apps tool catalogs without retaining unused snapshots
-@charliemarsh-oai
-#45441
-Preserve Guardian parent response IDs across sampling requests
-@jif-oai
-#45445
-Attribute command and plugin analytics to the invoking model
-@jwang-openai
-#45454
-Preserve tabs in non-bracketed paste bursts
-@etraut-openai
-#45455
-Refactor Windows sandbox setup and service helpers
-@zm-oai
-#45457
-Fix clipboard routing for tmux and SSH sessions
-@fcoury-oai
-#45459
-Resolve enterprise-managed MCP registrations in the catalog
-@nicksteele-oai
-#45461
-Label rollout compression failures by stage and I/O error kind
-@jif-oai
-#45463
-Allow dedicated listeners for managed network proxies
-@iceweasel-oai
-#45475
-Fix fuzzy match scoring within Unicode lowercase expansions
-@etraut-openai
-#45487
-Retain thread persistence acquisition through session cancellation
-@jif-oai
-#45489
-Update
-rustls
-and AWS-LC dependencies in Cargo and Bazel lockfiles
-@zm-oai
-#45491
-Remove Guardian subagent-spawner plumbing
-@felixxia-oai
-#45492
-Split Guardian V2 async scoring into focused modules
-@felixxia-oai
-#45493
-Make the Guardian deadline cancellation helper crate-private
-@felixxia-oai
-#45495
-Expose effective login methods in config requirements
-@acrognale-oai
-#45496
-Trace global user instruction loading
-@vkg-oai
-#45499
-Send local TUI images as portable attachments to remote app servers
-@etraut-openai
-#45501
-Render inline TeX math as Unicode in the TUI
-@etraut-openai
-#45502
-Add managed thread lifetimes with cancellation-safe startup
-@jif-oai
-#45503
-Add revocable network policy primitives to the HTTP client
-@acrognale-oai
-#45504
-Allow ConPTY output to close after the last console client exits
-@iceweasel-oai
-#45505
-Add lifecycle tracing for unified exec
-@anp-oai
-#45506
-Allow background persistence for steered user input
-@bryanashley
-#45509
-Share MCP tool specs until search results are selected
-@owenlin0
-#45513
-Allow setting
-daybreakEnabled
-when starting a thread
-@faizan-oai
-#45515
-Filter plugin-install test analytics by event type
-@zm-oai
-#45516
-Allow configuring the Guardian prompt template
-@won-openai
-#45517
-Use a dedicated mock server in the provider enforcement test
-@zm-oai
-#45518
-Route Guardian reviewers through ThreadManager for inline parents
-@jif-oai
-#45519
-Restore collaboration mode when resuming threads
-@etraut-openai
-#45520
-Add dependencies to the Windows sandbox service
-@zm-oai
-#45521
-Move Guardian reviewer startup into the pool
-@jif-oai
-#45524
-Enable MXC TTY launches and managed networking in the exec server
-@iceweasel-oai
-#45526
-Stage Python runtime wheels directly from package directories
-@charliemarsh-oai
-#45528
-Compress larger Windows release artifacts first
-@charliemarsh-oai
-#45529
-Expose selected workspace routing in app-server account reads
-@acrognale-oai
-#45533
-Harden and share Windows sandbox identity helpers
-@zm-oai
-#45534
-Honor explicit Unix socket grants in the Linux managed sandbox
-@viyatb-oai
-#45535
-Classify tool analytics events by call origin
-@eddie-openai
-#45537
-Move Guardian reviewer lifecycle into the extension
-@jif-oai
-#45542
-Add service-managed package registration for Windows sandbox accounts
-@zm-oai
-#45543
-Refactor image content to use a shared
-ImageReference
-type
-@kchainani-oai
-#45544
-Discourage logging full image generation results
-@Gan-Tu
-#45546
-Move daemon packages out of the standalone CLI installation
-@etraut-openai
-#45548
-Honor prepared Unix socket permissions in Seatbelt
-@viyatb-oai
-#45549
-Preserve streamed answers and plans when turns terminate
-@etraut-openai
-#45550
-Add opt-in registered package execution to the Windows sandbox
-@zm-oai
-#45554
-Use shared Bazel cache preparation in SDK CI
-@charliemarsh-oai
-#45556
-Add attachment upload and resolution APIs and pass stores into sessions
-@kchainani-oai
-#45558
-Seed missing daemon installs from complete local CLI packages
-@etraut-openai
-#45559
-Resume Windows sandbox registration refresh after service restarts
-@zm-oai
-#45579
-Copy current thread attachments into non-ephemeral forks
-@joeytrasatti-openai
-#45580
-Add explicit daemon package replacement from the CLI
-@etraut-openai
-#45602
-Fix retry classification for throttling and quota errors
-@sdcoffey
-#45612
-Render standalone display math in the TUI
-@etraut-openai
-#45649
-Add elicitation classification support to app and MCP analytics
-@priyanshusingh-de
-#45669
-Centralize child agent configuration in the agent module
-@jif-oai
-#45670
-Move V2 agent message delivery into
-AgentControl
-@jif-oai
-#45672
-Consolidate Guardian reviewer lifecycle ownership
-@jif-oai
-#45676
-Move spawned-agent interruption rules into
-AgentControl
-@jif-oai
-#45677
-Move Guardian review reporting and denial accounting into the extension
-@jif-oai
-#45679
-Retire the unused Guardian extension prototype API
-@felixxia-oai
-#45680
-Restrict guardian assessment parsing and circuit breaker visibility
-@felixxia-oai
-#45683
-Consolidate guardian transcript tests in
-guardian-context
-@felixxia-oai
-#45684
-Pass
-ReviewModel
-through guardian review sessions
-@felixxia-oai
-#45693
-Move Guardian approval routing into the reviewer extension
-@jif-oai
-#45711
-Add startup tool allowlists for threads
-@jif-oai
-#45716
-Classify MCP auth and approval outcomes in analytics
-@priyanshusingh-de
-#45729
-Move Guardian reviewer configuration into the extension
-@jif-oai
-#45730
-Separate executor sandbox selection from Windows sandbox levels
-@iceweasel-oai
-#45736
-Route Guardian requests through
-/responses
-with identifying headers
-@jif-oai
-#45737
-Separate Windows sandbox implementations from legacy setup modes
-@iceweasel-oai
-#45739
-Add typed account analytics reports to the backend client
-@fcoury-oai
-#45740
-Add account analytics data normalization to the TUI
-@fcoury-oai
-#45741
-Add token history and credit formatting helpers for analytics
-@fcoury-oai
-#45742
-Add account-bound authentication for analytics requests
-@fcoury-oai
-#45746
-Explicitly gate DotSlash publishing on release success
-@chess-oai
-#45749
-Extract reusable Bash and Zsh startup scripts
-@jif-oai
-#45755
-Honor canonical plugin disables for shared connectors
-@mzeng-openai
-#45757
-Wire Windows sandbox selection into managed proxy routing
-@iceweasel-oai
-#45760
-Disable V8 optimization paths affected by array sort bugs
-@kliu128
-#45762
-Load analytics reports with server plans and account identity checks
-@fcoury-oai
-#45763
-Add stacked chart primitives for account analytics
-@fcoury-oai
-#45764
-Add an account analytics dashboard to
-/usage
-@fcoury-oai
-#45765
-Add Top chats to usage analytics
-@fcoury-oai
-#45766
-Add gated plan usage history to TUI analytics
-@fcoury-oai
-#45768
-Add consumer Top chats usage analytics
-@fcoury-oai
-#45769
-Add an account Summary tab to Analytics
-@fcoury-oai
-#45770
-Improve analytics chart readability and navigation
-@fcoury-oai
-#45772
-Expose experimental analytics plan history and improve navigation
-@fcoury-oai
-#45779
-Use native process identities for PID-managed daemons
-@etraut-openai
-#45780
-Allow daemon updates to restore pinned packages to latest stable
-@etraut-openai
-#45781
-Normalize bullet glyphs in the image preparation disconnect snapshot
-@jgershen-oai
-#45782
-Preserve Guardian authorization evidence across checkpoint migration
-@felixxia-oai
-#45789
-Preserve Guardian evidence during checkpoint migration
-@felixxia-oai
-#45794
-Support image references by file ID in inputs and tool outputs
-@kchainani-oai
-#45796
-Preserve
-ImageUserInput
-in the Python SDK
-@kchainani-oai
-#45799
-Complete Windows sandbox uninstall cleanup
-@chess-oai
-#45805
-Preserve MCP App UI metadata in tool-call events and history
-@victor-openai
-#45806
-Restrict plugin install requests to the root thread
-@rennie-openai
-#45807
-Record interrupted turns in managed daemon recovery snapshots
-@etraut-openai
-#45809
-Retire the personality feature flag and document deprecated settings
-@rhan-oai
-#45811
-Bound WSL terminal detection and handle inconclusive probes safely
-@etraut-openai
-#45812
-Add workspace routing support for Responses requests
-@acrognale-oai
-#45813
-Track Windows sandbox policy and per-thread executor hosts in the TUI
-@etraut-openai
-#45817
-Add a bounded Mermaid text renderer
-@etraut-openai
-#45820
-Continue interrupted work after managed daemon restarts
-@etraut-openai
-#45821
-Use app-server state for TUI Windows sandbox decisions
-@etraut-openai
-#45822
-Add opt-in response body limits to the HTTP transport
-@sergio-oai
-#45823
-Run R2 publishing when release dependencies succeed
-@dkumar-oai
-#45825
-Add opt-in nonfatal handling for clock read failures
-@vivi
-#45830
-Use app-server configuration for Windows sandbox state in the TUI
-@etraut-openai
-#45831
-Allow session-only model and reasoning selection in the TUI
-@etraut-openai
-#45837
-Hide WSLg's duplicate root in restricted Linux sandboxes
-@etraut-openai
-#45845
-Revert the current thread when editing an earlier TUI prompt
-@etraut-openai
-#45849
-Preserve the app-server shutdown signal future across loop iterations
-@jgershen-oai
-#45852
-Preserve executor path conventions in permission summaries
-@seanh-oai
-#45854
-Add
-/daemon
-menu for local background server updates
-@etraut-openai
-#45863
-Preserve executor path URIs in permission profile workspace roots
-@seanh-oai
-#45865
-Reject paths in project documentation fallback filenames
-@etraut-openai
-#45900
-Add a hidden HTTP/3 TCP tunnel command
-@richardopenai
-#45915
-Make Code Mode wrappers transparent to Guardian model policies
-@jif-oai
-#45928
-Bound model catalog decode errors and classify request timeouts
-@jif-oai
-#45933
-Avoid redundant model catalog lookups in reused Guardian reviewers
-@jif-oai
-#45956
-Record memory storage size after successful consolidation
-@jif-oai
-#45957
-Centralize Guardian policy resolution in config and protocol
-@jif-oai
-#45960
-Tag memory usage telemetry with the memory version
-@jif-oai
-#45964
-Expose partial completion in rollout compression metrics
-@jif-oai
-#45966
-Measure rollout read and materialization durations
-@jif-oai
-#45978
-Keep selection adjacent when hiding tasks in the agents overview
-@etraut-openai
-#45980
-Fall back to summary history for read-only conversations
-@etraut-openai
-#45981
-Preserve session config when switching thread permission profiles
-@etraut-openai
-#45982
-Use native DNS resolution for the network proxy on macOS
-@jdkula-openai
-#45983
-Show a loading message when opening tasks from the agents overview
-@etraut-openai
-#45984
-Isolate app-server Unix sockets from filesystem-restricted commands
-@etraut-openai
-#45985
-Replace guardian review result tuples with named structs
-@felixxia-oai
-#45987
-Centralize Guardian action preparation for review
-@felixxia-oai
-#46002
-Extract route-aware HTTP request execution into a separate module
-@acrognale-oai
-#46004
-Preserve attachment Unix socket grants when controller policy is omitted
-@open-matt
-#46006
-Report clock failures again after recovery
-@anp-oai
-#46008
-Route built-in permission selections through the app server
-@etraut-openai
-#46009
-Centralize compaction checkpoint selection and validation
-@felixxia-oai
-#46010
-Enable app tool result metadata with analytics controls
-@ningyi-oai
-#46011
-Enforce managed residency when constructing API providers
-@andrewgu-oai
-#46013
-Route permission shortcuts through the shared selection flow
-@etraut-openai
-#46015
-Allow callers to disable executor skills per environment
-@vkg-oai
-#46019
-Allow hosted Apps MCP contributions to override the protocol mode
-@teddywyly-oai
-#46020
-Add an experimental rollout compression endpoint
-@jif-oai
-#46026
-Centralize model-message resolution and rendering in
-codex-prompts
-@rhan-oai
-#46027
-Document and test
-?
-wildcards in network proxy domain patterns
-@viyatb-oai
-#46029
-Allow browser app cleanup hooks on interrupt
-@syuan-oai
-#46031
-Keep Noise relay streams alive after repeated handshake failures
-@viyatb-oai
-#46032
-Require forced macOS preferences for managed configuration
-@joeflorencio-openai
-#46033
-Preserve orchestrator skill caches across MCP runtime updates
-@hlevy-openai
-#46035
-Add per-app tool exposure configuration
-@ptiet-oai
-#46036
-Preserve config error causes when saving the approvals reviewer
-@darius-oai
-#46038
-Test Windows sandbox bin DACL modification permissions
-@zm-oai
-#46040
-Default TUI animations off when a screen reader is detected
-@etraut-openai
-#46041
-Tighten request handling in Guardian approval tests
-@jgershen-oai
-#46042
-Add read-only policy support to MCP tool requests
-@rennie-openai
-#46043
-Repair expired Windows sandbox account passwords during setup
-@zm-oai
-#46044
-Include Code Mode tool metadata in compaction prompts
-@ningyi-oai
-#46047
-Tag rollout compression metrics by trigger
-@jif-oai
-#46051
-Track WebSocket continuation modes and full-input send reasons
-@vkg-oai
-#46054
-Render Mermaid code blocks as diagrams in the TUI
-@etraut-openai
-#46058
-Attribute analytics events to realtime voice sessions
-@chrisdong-oai
-#46063
-Trim Guardian tests and tighten request layout assertions
-@felixxia-oai
-#46064
-Consolidate Guardian tests at shared policy and context boundaries
-@felixxia-oai
-#46065
-Route prepared images through the attachment store
-@kchainani-oai
-#46066
-Keep MCP user interaction on the root thread
-@rennie-openai
-#46067
-Remove the
-done
-prefix from TUI completion timestamps
-@etraut-openai
-#46069
-Use syntax theme colors for inline code and file paths
-@etraut-openai
-#46070
-Suppress warnings when skill descriptions are shortened
-@etraut-openai
-#46071
-Add a configurable F8 shortcut for voice conversations
-@etraut-openai
-#46072
-Account for file images in context budgets and Guardian reviews
-@kchai
+Split Windows sandbox cleanup into 

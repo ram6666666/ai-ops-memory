@@ -4,36 +4,36 @@
     "claude-code-feed": {
       "baseline_at": "2026-09-03T01:07:07+00:00",
       "content_type": "text/plain; charset=utf-8",
-      "last_changed_at": "2026-12-17T15:04:03+00:00",
-      "sha256": "1996278bb205c60d1bfc7beb3d5a338c2fc8f90d22044d7df0968a680bf0429c",
+      "last_changed_at": "2026-12-18T14:59:27+00:00",
+      "sha256": "e86e07553e0d316477a70338851e02d65e5388fa37d62dc5d3846aa62a1cae7d",
       "url": "https://raw.githubusercontent.com/anthropics/claude-code/main/feed.xml"
     },
     "kimi-work-release-notes": {
       "baseline_at": "2026-09-03T01:07:07+00:00",
       "content_type": "text/html; charset=utf-8",
-      "last_changed_at": "2026-12-16T18:56:07+00:00",
-      "sha256": "a1c1f4b743c4129b0994fe305dc0f9cca8f8f5c1872f8ef90244b5bd6960a575",
+      "last_changed_at": "2026-12-18T14:59:27+00:00",
+      "sha256": "99655cba4cfcdbe111068427b833a1be82b41e30c54d4db0ddbe40c339fdb118",
       "url": "https://www.kimi.ai/zh-hans/help/kimi-work/release-notes"
     },
     "openai-chatgpt-release-notes": {
       "baseline_at": "2026-09-28T16:44:39+00:00",
       "content_type": "text/html; charset=utf-8",
-      "last_changed_at": "2026-12-17T15:04:03+00:00",
-      "sha256": "08a26923027289ae56daaacbdcac80bf368c454792ac54cf93ed6dcfa9fc3d82",
+      "last_changed_at": "2026-12-18T14:59:27+00:00",
+      "sha256": "a418dd7983130b713a3d03c7d08f205ee9c5445ef32d368d412cbfbaf0a648f5",
       "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
     },
     "openai-codex-changelog": {
       "baseline_at": "2026-09-28T16:44:39+00:00",
       "content_type": "text/html; charset=utf-8",
-      "last_changed_at": "2026-12-17T15:04:03+00:00",
-      "sha256": "15d81c1b9e6e690d48fb5a48f6872b4830947e52070db8c2a82c3d4cfcf35d4d",
+      "last_changed_at": "2026-12-18T14:59:27+00:00",
+      "sha256": "89aa79334d1a8029a8209dba12ee6c1512aa77e5b042c1dcecd4cbb5e1b7a907",
       "url": "https://help.openai.com/en/articles/11428266-codex-changelog"
     },
     "qoder-release-notes": {
       "baseline_at": "2026-09-03T01:07:07+00:00",
       "content_type": "text/html; charset=utf-8",
-      "last_changed_at": "2026-12-12T01:29:59+00:00",
-      "sha256": "75d21e5ac6ae746dfc9a7691f1cabc04b6564a22ca1e813edca1509fb8cf35d5",
+      "last_changed_at": "2026-12-18T14:59:27+00:00",
+      "sha256": "03287f87efb5d2661a678172cf39989de52b0189c87bf53becde56a962e498bd",
       "url": "https://docs.qoder.com/release-notes/qoder"
     },
     "qoderwork-release-notes": {
