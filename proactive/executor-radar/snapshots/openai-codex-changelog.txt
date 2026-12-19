@@ -181,6 +181,10 @@ Overview
 Quickstart
 Architecture
 Configuring Agents
+Prebuilt agents
+Code review agent
+CI diagnosis agent
+Security review agent
 Sessions
 Run and continue sessions
 Events and items
@@ -16540,7 +16544,4 @@ Use OpenSSL 3.6.4 for musl builds
 Extract Windows sandbox setup and installation storage into the library
 @zm-oai
 #45176
-Wire the Windows MXC sandbox into command execution
-@iceweasel-oai
-#45178
-Split Windows sandbox cleanup into 
+Wire the Windows MXC sandbox into 
