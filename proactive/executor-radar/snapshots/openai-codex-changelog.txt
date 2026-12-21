@@ -302,6 +302,12 @@ Accuracy optimization
 Evaluation
 Evaluation best practices
 Promptfoo
+Get started
+OpenAI-hosted setup
+Targets
+Evals
+Red team scans
+Findings and reports
 Cost and throughput
 Cost optimization
 Prompt caching
@@ -16541,7 +16547,4 @@ Remove Astra sparkle animation from the TUI composer
 Use OpenSSL 3.6.4 for musl builds
 @zm-oai
 #45169
-Extract Windows sandbox setup and installation storage into the library
-@zm-oai
-#45176
-Wire the Windows MXC sandbox into 
+Extract Windows sandbox setup and insta

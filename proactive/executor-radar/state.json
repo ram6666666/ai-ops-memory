@@ -18,15 +18,15 @@
     "openai-chatgpt-release-notes": {
       "baseline_at": "2026-09-28T16:44:39+00:00",
       "content_type": "text/html; charset=utf-8",
-      "last_changed_at": "2026-12-20T14:31:38+00:00",
-      "sha256": "2c603049e5628b43b356238362a4140cd990bc7559c388136111d88861fee062",
+      "last_changed_at": "2026-12-21T17:54:08+00:00",
+      "sha256": "b6ec0254b2b303ff3d87c1882d547a90d6d5b0ecf0e8f3526f31553db8507bb5",
       "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
     },
     "openai-codex-changelog": {
       "baseline_at": "2026-09-28T16:44:39+00:00",
       "content_type": "text/html; charset=utf-8",
-      "last_changed_at": "2026-12-19T14:08:26+00:00",
-      "sha256": "c0bd5248f5b154e02500dfc7f004ef3b967897482c315aac75d10afca5795b2f",
+      "last_changed_at": "2026-12-21T17:54:08+00:00",
+      "sha256": "ec37b187c19345d98370afc69700e1b365126968cbdaa7591f7cf88d9c65b252",
       "url": "https://help.openai.com/en/articles/11428266-codex-changelog"
     },
     "qoder-release-notes": {
