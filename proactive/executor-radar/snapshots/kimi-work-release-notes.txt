@@ -30,14 +30,6 @@ AI 研究 Agent
 集群
 运行多智能体任务
 全部功能
-模型
-Kimi K3.1 Pro
-新
-Kimi K3
-Kimi K2.7 Code
-Kimi K2.6
-Kimi K2.5
-全部模型
 API
 API
 使用场景
@@ -48,6 +40,7 @@ API
 搭建博客网站
 开展学术研究
 开展市场调研
+生成商业计划书
 制作简历
 制作宣传册
 全部使用场景
@@ -57,6 +50,7 @@ AI 落地页生成器
 图片生成网站
 AI 文档生成器
 浏览器智能体
+AI 编程智能体
 AI Python 代码生成器
 AI C++ 代码生成器
 全部 AI 能力
@@ -76,6 +70,7 @@ Kimi 企业版
 联系销售
 研究
 研究
+Kimi K3.2 Flash
 Kimi K3.1 Pro
 Kimi K3
 PerceptionBench
@@ -621,6 +616,7 @@ PPT
 集群
 全部功能
 研究
+Kimi K3.2 Flash 技术博客
 Kimi K3.1 Pro 技术博客
 Kimi K3 技术博客
 Kimi K2.6 技术博客
@@ -634,6 +630,7 @@ WorldVQA
 创建作品集网站
 搭建博客网站
 开展学术研究
+生成商业计划书
 制作宣传册
 案例展示
 全部使用场景
@@ -646,6 +643,7 @@ AI 落地页生成器
 图片生成网站
 AI 文档生成器
 浏览器智能体
+AI 编程智能体
 AI Python 代码生成器
 AI C++ 代码生成器
 全部 AI 能力
@@ -656,13 +654,6 @@ AI Agent 详解
 搭建落地页
 制作海报
 全部文章
-模型
-Kimi K3.1 Pro
-Kimi K3
-Kimi K2.7 Code
-Kimi K2.6
-Kimi K2.5
-全部模型
 公司
 Moonshot AI
 品牌指南
