@@ -4,8 +4,8 @@
     "claude-code-feed": {
       "baseline_at": "2026-09-03T01:07:07+00:00",
       "content_type": "text/plain; charset=utf-8",
-      "last_changed_at": "2026-12-23T15:46:53+00:00",
-      "sha256": "86be7f58cfeca2f7f6f7a72148425b1161b2f2f860ab11244de28561a375d05c",
+      "last_changed_at": "2026-12-24T15:41:42+00:00",
+      "sha256": "7297c9bc75d4cc2a5594abe4e4c53bdc6bb46e6330c7ddc32b7d57b1bf87b6a5",
       "url": "https://raw.githubusercontent.com/anthropics/claude-code/main/feed.xml"
     },
     "kimi-work-release-notes": {
@@ -18,8 +18,8 @@
     "openai-chatgpt-release-notes": {
       "baseline_at": "2026-09-28T16:44:39+00:00",
       "content_type": "text/html; charset=utf-8",
-      "last_changed_at": "2026-12-23T15:46:53+00:00",
-      "sha256": "075781b6f897660bb9504912d92ef003ab311f6c0ec85f2c1b250932e314dae5",
+      "last_changed_at": "2026-12-24T15:41:42+00:00",
+      "sha256": "a6cc2e5191ef187721c4859dcd1e96ea3b2e996e29f1d72d79c078b2ee90ff9c",
       "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
     },
     "openai-codex-changelog": {
@@ -32,8 +32,8 @@
     "qoder-release-notes": {
       "baseline_at": "2026-09-03T01:07:07+00:00",
       "content_type": "text/html; charset=utf-8",
-      "last_changed_at": "2026-12-18T14:59:27+00:00",
-      "sha256": "03287f87efb5d2661a678172cf39989de52b0189c87bf53becde56a962e498bd",
+      "last_changed_at": "2026-12-24T15:41:42+00:00",
+      "sha256": "89fd5fb7caffdc0d552316baca320a29e0b42c1ecdd5e4ec66cc3efb69c5eae0",
       "url": "https://docs.qoder.com/release-notes/qoder"
     },
     "qoderwork-release-notes": {

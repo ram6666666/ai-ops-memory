@@ -42,6 +42,25 @@ Qoder Release Notes
 This page lists the release history for Qoder in reverse chronological order. Haven’t downloaded yet?
 Get it now
 ​
+December 23, 2026
+Qoder 0.6.12
+Voice Input in Qoder Bot
+Features
+Qoder Bot voice input
+: Click the microphone or press and hold the message box in the main chat to convert speech to text. Edit the text before sending.
+Improvements
+Remote conversations
+: Scroll up to view earlier messages while managed SSH and WSL tasks are running.
+ZIP attachments
+: Increased the size limit for individual ZIP attachments that require a local copy to 500 MiB in local tasks.
+Qoder Bot conversations
+: Added widescreen support and improved multi-image layouts and message sending animations.
+Fixes
+Fixed an issue where Qoder Bot still showed a disconnected status after the network recovered.
+Fixed an issue where Forge (Beta) did not use the model selected for the current stage.
+Fixed an issue where closing a file preview also hid the side task.
+Fixed an issue that prevented some large files from being dragged into a conversation.
+​
 December 18, 2026
 Qoder 0.6.11
 Custom Instructions and Sites in the Cloud
