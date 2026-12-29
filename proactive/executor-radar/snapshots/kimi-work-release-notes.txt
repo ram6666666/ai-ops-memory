@@ -30,6 +30,15 @@ AI 研究 Agent
 集群
 运行多智能体任务
 全部功能
+模型
+Kimi K3.2 Flash
+新
+Kimi K3.1 Pro
+Kimi K3
+Kimi K2.7 Code
+Kimi K2.6
+Kimi K2.5
+全部模型
 API
 API
 使用场景
@@ -654,6 +663,14 @@ AI Agent 详解
 搭建落地页
 制作海报
 全部文章
+模型
+Kimi K3.2 Flash
+Kimi K3.1 Pro
+Kimi K3
+Kimi K2.7 Code
+Kimi K2.6
+Kimi K2.5
+全部模型
 公司
 Moonshot AI
 品牌指南

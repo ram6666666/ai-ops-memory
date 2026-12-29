@@ -160,7 +160,6 @@ Prompt generation
 Frontend prompting
 Reasoning
 Reasoning models
-Reasoning best practices
 Images
 Images and vision
 Image input cost calculator
@@ -16620,4 +16619,7 @@ codex doctor
 output
 @dkovalenko-oai
 #47331
-Avoid redundant spacing above the transcript comp
+Avoid redundant spacing above the transcript composer
+@fcoury-oai
+#47332
+A

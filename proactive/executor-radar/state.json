@@ -11,22 +11,22 @@
     "kimi-work-release-notes": {
       "baseline_at": "2026-09-03T01:07:07+00:00",
       "content_type": "text/html; charset=utf-8",
-      "last_changed_at": "2026-12-22T15:52:05+00:00",
-      "sha256": "0d0c87b555a487e129c1b836edada041deebf00ac8e4d105b3463e396573c00c",
+      "last_changed_at": "2026-12-29T16:30:47+00:00",
+      "sha256": "5b6f5406617fb92c4f98099a261e9141be9eee8bca9865403091dbc7c2f8db53",
       "url": "https://www.kimi.ai/zh-hans/help/kimi-work/release-notes"
     },
     "openai-chatgpt-release-notes": {
       "baseline_at": "2026-09-28T16:44:39+00:00",
       "content_type": "text/html; charset=utf-8",
-      "last_changed_at": "2026-12-28T18:59:32+00:00",
-      "sha256": "0da6ebc298a1497ce6e8e2b4e2d848d60dfadf4f8da2d62b6514d04678ef73b5",
+      "last_changed_at": "2026-12-29T16:30:47+00:00",
+      "sha256": "19f6d3968327ab172eb3e22c13723de2da1130883f17a49e0140c3b423a55771",
       "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
     },
     "openai-codex-changelog": {
       "baseline_at": "2026-09-28T16:44:39+00:00",
       "content_type": "text/html; charset=utf-8",
-      "last_changed_at": "2026-12-23T15:46:53+00:00",
-      "sha256": "8e0ddee52d83a2697ea931b90b48f4198edd3fe912672158bea319c1e485a999",
+      "last_changed_at": "2026-12-29T16:30:47+00:00",
+      "sha256": "8c9b60b04a0a4780fa7c027bbacaf6a8e5a57fb874789aa422a3e92ababa5e86",
       "url": "https://help.openai.com/en/articles/11428266-codex-changelog"
     },
     "qoder-release-notes": {
