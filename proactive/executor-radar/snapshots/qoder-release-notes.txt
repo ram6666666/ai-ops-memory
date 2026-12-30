@@ -40,6 +40,19 @@ Qoder Release Notes
 This page lists the release history for Qoder in reverse chronological order. Haven’t downloaded yet?
 Get it now
 ​
+December 29, 2026
+Qoder 0.6.13
+Everyday Polish
+Improvements
+Qoder Bot
+: Error messages now explain when the model service is busy or requests are rate-limited and suggest trying again later.
+Fixes
+Fixed an issue where some tasks remained in the “Running” state while awaiting approval, preventing users from responding to approval requests.
+Fixed an issue that prevented some background task statuses and subagent activity logs from loading.
+Fixed an issue where some tool calls were missing from the Task Monitor.
+Fixed an issue that prevented some users from manually entering their credentials when automatic sign-in to a trusted enterprise cloud computer failed.
+Fixed an issue where the sign-in button for a trusted enterprise cloud computer was obscured in windows with limited height.
+​
 December 23, 2026
 Qoder 0.6.12
 Voice Input in Qoder Bot
