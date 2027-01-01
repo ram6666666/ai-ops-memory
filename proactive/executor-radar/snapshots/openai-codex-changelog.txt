@@ -16251,226 +16251,375 @@ Use request notifications in the cloud config loader lifetime test
 Allow Left to open the command center from read-only conversations
 @etraut-openai
 Full release on Github
+2026-09-26
+Codex CLI
+0.157.1
+$
+npm
+install
+-g
+@openai/codex@0.157.1
+View details
+Chores
+Release highlights could not be determined: the supplied PR index is empty, and the GitHub tag comparison returned 404.
+Changelog
+Full Changelog:
+rust-v0.157.0...rust-v0.157.1
+Full release on Github
 2026-09-25
 macOS security update
 26.924
 Security fixes
 Fixed CVE-2026-100754 on macOS in version 26.924.20706, with thanks to Patrick Wardle, Objective-See Foundation.
-2026-09-23
-ChatGPT for iOS
-1.2026.258
-New features
-Redesigned home screen.
-New iPad split view keeps your task list beside the open task in landscape.
-Added support for browsing changes inside nested Git repositories.
-Improvements and bug fixes
-Side chats now carry over attachments, selected text, and review comments.
-Fixed replies appearing blank or incomplete when the next queued prompt starts.
-New tasks preserve your selected computer and better recognize project checkouts and worktrees.
-More reliable file links, with clearer loading feedback when opening files and new tasks.
-Clearer error messages explain why task history could not load and what to try next.
-Smoother animations when adding photos from the camera or Photo Library.
-Fixed pairing failures caused by an incorrect device clock and SSH connection issues on Mac and Linux.
-2026-09-22
-Codex app
-26.917
-New features
-Added a notification sound setting for task completions, permission requests, and questions. Choose
-Default
+2026-09-25
+Codex CLI
+0.157.0
+$
+npm
+install
+-g
+@openai/codex@0.157.0
+View details
+New Features
+Added GPT-6 Sol and Luna, including Amazon Bedrock support and migration prompts for older models. (
+#47332
 ,
-Classic
-, or
-None
-. On macOS, you can also choose a system sound or import an audio file.
-Performance improvements and bug fixes
-Added a sign-in recovery dialog for session errors that prevent app startup.
-Preserved chat titles in the
-Rename
-dialog when worktree setup finishes.
-2026-09-22
-GPT-6 Sol and Luna in Codex and ChatGPT Work
-GPT-6 Sol and GPT-6 Luna are rolling out to Codex and ChatGPT Work at lower token prices than their GPT-5.6 predecessors. Use Sol for complex coding and agentic workflows, and Luna for focused, high-volume tasks.
-Both models are rolling out to Plus, Pro, Business, Enterprise, and Edu users. Free and Go users can access Luna in the desktop app. Availability depends on rollout and workspace settings; Enterprise administrators must enable the new models. In ChatGPT, the models are available in Work and Codex, but not Chat.
-Choose a model in the picker when available. In the CLI, use
-/model
-or start a task with
-codex --model gpt-6-sol
-or
-codex --model gpt-6-luna
-.
-See
-Models
-for selection and migration guidance,
-Pricing
-for credit rates and usage, and
-Workspace model availability
-for administrator controls.
-2026-09-22
-Codex CLI
-0.156.0
-$
-npm
-install
--g
-@openai/codex@0.156.0
-View details
-See the full release notes on GitHub.
-Full release on Github
-2026-09-18
-ChatGPT for iOS
-1.2026.251
-New features
-Create folders directly from the file picker.
-Added support for writing blocks, with draft alternatives and copy actions.
-Improvements and bug fixes
-New tasks remember your worktree mode and setup environment for each project.
-Long queued prompts show a compact preview and expand on tap.
-Fixed queued prompts missing or appearing outdated after reopening a task.
-Worktree task cards now open correctly after setup completes.
-Restored the new-task button for projects containing only worktree tasks.
-Improved voice-call reliability during temporary connection interruptions.
-Better alignment of project, environment, and Git controls on iPad.
-Fixed the thinking timer resetting when a new task starts.
-2026-09-17
-Codex app
-26.915
-Performance improvements and bug fixes
-Fixed WSL terminals opening in the wrong Linux distribution or project folder.
-Fixed adding WSL project folders, including folders on mapped drives.
-Updated sign-in screens to show only the methods allowed by your organization’s policy.
-2026-09-16
-Codex app
-26.911
-Performance improvements and bug fixes
-Fixed back navigation getting stuck between settings and a chat.
-Kept configuration warnings visible after app startup and window reloads.
-Improved focus and alignment in answer fields for questions from Codex.
-2026-09-14
-GPT-5.3-Codex-Spark deprecated
-GPT-5.3-Codex-Spark was deprecated on September 14, 2026. The research preview is no longer available in the ChatGPT desktop app, Codex CLI, or IDE extension.
-Switch to one of the
-recommended models
-, and update saved configurations, custom agents, and scripts that select
-gpt-5.3-codex-spark
-.
-For faster responses with a supported model, see
-Fast mode
-.
-2026-09-14
-GPT-5.5 retires from ChatGPT, ChatGPT Work, and Codex on October 14
-On October 14, 2026, GPT-5.5 will retire from ChatGPT, ChatGPT Work, and Codex on all plans, including consumer, Business, Enterprise, and Edu plans. This retirement does not apply to the OpenAI API.
-For Codex with ChatGPT sign-in, choose an available replacement for your plan and client. See
-GPT-5.5 retirement
-for migration guidance.
-Update workspace defaults, saved model settings, managed configurations, custom agents, scheduled tasks, and scripts that still select
-gpt-5.5
-.
-See
-GPT-5.5 retirement
-and
-workspace model availability
-for migration guidance.
-2026-09-11
-Quick chats with Pets and Appshots on Windows
-26.908
-Chat while you work
-Keep ChatGPT close while you work in other apps. In the ChatGPT desktop app on macOS and Windows, you can now type a quick chat from the floating Pets controls and press
-Enter
-to send it. Use
-@
-to add context and
-$
-to choose a skill. Select the bell icon to follow progress in your threads, then select a thread to open the full conversation.
-Choose a companion or show just the controls in
-Settings > Pets
-. Press
-Option+Space
-on macOS or
-Windows+Alt+P
-on Windows to show the controls and focus Quick Chat. Pressing the shortcut again keeps Quick Chat open. You can change
-Show pet
-in
-Settings > Keyboard shortcuts
-. To hide the controls, select
-Hide pet
-in the command menu or
-Settings > Pets
-.
-On macOS, you can also send an appshot to the floating controls. Keep the main ChatGPT window in the background and choose
-Automatic
+#47347
+)
+Enabled fullscreen transcripts by default and added Shift-click to extend text selections. (
+#47178
+,
+#47414
+)
+Enabled automatic background-server startup for eligible interactive sessions, with recovery choices when server settings are incompatible. (
+#47179
+,
+#47318
+)
+Added an
+f
+shortcut to fork conversations open in another app, preserving drafts and queued prompts. (
+#47185
+)
+Made
+/import
+available in remote sessions and local background-server sessions. (
+#47317
+)
+Improved terminal rendering with Unicode bullets, checkboxes, aligned equations, and optimization notation. (
+#47191
+,
+#47322
+)
+Bug Fixes
+Preserved active voice conversations when switching threads. (
+#47381
+)
+Recovered unsent question answers into the composer when turns end, without disrupting active history searches. (
+#47422
+,
+#47423
+)
+Respected tmux mouse settings and restored native scrollback for Terminal.app over SSH in automatic screen mode. (
+#47399
+,
+#47417
+)
+Fixed configured proxy routing for realtime connections and standalone web search, including search redirects. (
+#47101
+,
+#47142
+,
+#47204
+)
+Added retries for transient file-upload failures and increased the upload timeout to five minutes. (
+#47122
+,
+#47393
+)
+Enforced network restrictions across redirects and ongoing HTTP and WebSocket traffic, including cancellation when policy changes revoke access. (
+#47389
+,
+#47407
+)
+Changelog
+Full Changelog:
+rust-v0.156.0...rust-v0.157.0
+#47063
+Add a partial index for agent message board root posts
+@jif-oai
+#47064
+Stop redundant message-board reads when limits reach one
+@jif-oai
+#47065
+Deduplicate deprecation notices in the TUI transcript
+@etraut-openai
+#47068
+Highlight selected newlines in the transcript view
+@etraut-openai
+#47073
+Wait for thread idle in Guardian context budget tests
+@jif-oai
+#47074
+Refresh host-supplied cloud skills at turn startup
+@TAFOYA-OAI
+#47075
+Include attributed previews in agent message board notifications
+@jif-oai
+#47077
+Serialize environment updates and cancel removed pending attachments
+@sayan-oai
+#47079
+Mask daemon socket paths exposed through ancestor bind mounts
+@nicksteele-oai
+#47081
+Track cumulative MCP attribution across requests and thread history
+@peilin-openai
+#47082
+Show the voice toggle in the TUI shortcut overlay
+@etraut-openai
+#47083
+Extract per-thread enrichment into a dedicated async helper
+@aibrahim-oai
+#47084
+Avoid building a host SQLite driver for SQLx macros
+@aibrahim-oai
+#47085
+Update model catalog descriptions and GPT-5.6-Sol priority
+@andrewgu-oai
+#47086
+Format analytics credit usage with consistent decimal precision
+@fcoury-oai
+#47088
+Disable unused default dependency features
+@aibrahim-oai
+#47089
+Centralize JSON-RPC response serialization through payloads
+@aibrahim-oai
+#47094
+Restrict Unix local MCP servers to stdio descriptors
+@yuzhu-oai
+#47095
+Remove the
+rust-release-prepare
+workflow
+@andrewgu-oai
+#47096
+Keep TUI hints immediately above the composer
+@fcoury-oai
+#47100
+Preserve assistant answers in bounded TUI task responses
+@etraut-openai
+#47101
+Honor configured proxies for realtime WebSocket connections
+@celia-oai
+#47106
+Preserve originating turn metadata for yielded skill calls
+@eddie-openai
+#47108
+Preserve required Windows runtime variables for filesystem helpers
+@iceweasel-oai
+#47112
+Lowercase the retry hint for conversations open in another app
+@fcoury-oai
+#47113
+Persist thread creator identity in rollouts and SQLite
+@nornagon-openai
+#47114
+Preserve and expose thread item lifecycle timestamps
+@chiam-oai
+#47116
+Honor the configured product SKU in remote plugin requests
+@jessedu-oai
+#47118
+Support model-catalog overrides for Code Mode tool messages
+@rhan-oai
+#47121
+Pass thread IDs to attachment uploads
+@kchainani-oai
+#47122
+Increase OpenAI file blob upload timeout from 60 seconds to 5 minutes
+@wilkes-oai
+#47125
+Add extra policy configuration for Guardian reviews
+@won-openai
+#47129
+Preserve foreign working directories in extension tool environments
+@anp-oai
+#47130
+Remove the
+ultrafast
+service tier from
+gpt-5.6-sol
+@andrewgu-oai
+#47132
+Support caller-provided MITM CAs in the network proxy
+@viyatb-oai
+#47137
+Prevent horizontal transcript selection from triggering autoscroll
+@imac-oai
+#47142
+Honor system proxy settings for standalone web search
+@celia-oai
+#47143
+Extract exec-server CLI startup into a dedicated module
+@anp-oai
+#47149
+Update code mode catalog snapshot hashes
+@andrewgu-oai
+#47155
+Ignore stale thread-close notifications after resuming a thread
+@etraut-openai
+#47158
+Harden gateway OAuth credential persistence and error redaction
+@alexsong-oai
+#47159
+Expose HTTP origins in MCP server status
+@frantic-openai
+#47162
+Apply workspace routing to Guardian v2 classifier requests
+@acrognale-oai
+#47170
+Add explicit gateway login control and authentication status
+@alexsong-oai
+#47174
+Preserve empty cell metadata under pending tool-call pressure
+@ningyi-oai
+#47178
+Enable the fullscreen transcript by default
+@etraut-openai
+#47179
+Enable automatic daemon startup by default
+@etraut-openai
+#47185
+Allow forking conversations locked by another app in the TUI
+@fcoury-oai
+#47191
+Render aligned equations and optimization notation in TUI math
+@etraut-openai
+#47199
+Separate thread preparation from execution persistence
+@dermanyang-oai
+#47204
+Resolve proxy routes for standalone web search redirects
+@celia-oai
+#47207
+Add explicit gateway OAuth sign-in to app-server
+@alexsong-oai
+#47212
+Preserve MCP request trace context across transport workers
+@bromano-oai
+#47235
+Route multi-agent spawning through
+SpawnRequest
+@jif-oai
+#47236
+Suppress agent message board notifications to the post author
+@jif-oai
+#47240
+Prevent V2 agent eviction from racing with queued messages
+@jif-oai
+#47244
+Centralize agent resume handling in
+LocalAgentControl
+@jif-oai
+#47248
+Add explicit app and account targets to MCP resource reads
+@victor-openai
+#47249
+Drop descendant channel posts from retained remote compaction v2 history
+@jif-oai
+#47252
+Return agent snapshots from
+close_agent
+@jif-oai
+#47257
+Preserve explicit message-board unsubscribes when posting
+@jif-oai
+#47258
+Test spawn settings reporting after child removal
+@jif-oai
+#47259
+Subscribe authors to message-board channels created by posting
+@jif-oai
+#47263
+Expose hosted plugin extensions in app-server summaries
+@victor-openai
+#47267
+Stream agent snapshots from local status subscriptions
+@jif-oai
+#47271
+Implement
+AgentControl
 for
-Appshot destination
-.
-Learn more about
-Pets
-.
-Share an app window on Windows
-Appshots
-are now available in the ChatGPT desktop app on Windows. Press both Alt keys to share the frontmost app window with ChatGPT, then ask a question or describe what you want to do. An appshot includes a screenshot and available text from that window. You can customize the shortcut and choose which chat receives it in settings.
-Other improvements and bug fixes
-Open files directly from a conversation’s
-Sources
-panel, or download files that ChatGPT can’t preview.
-Assign a
-Codex Micro
-key to
-Insert text
-and add your own reusable text to the active prompt without sending it.
-Reset a pet to its default size in settings. Custom pets also stay in place when you refresh their artwork.
-Keep unfinished comments on response text when you switch chats and return.
-ChatGPT dictation now respects your saved
-Main language
-preference.
-Keep tab widths and scroll positions more stable as you close browser tabs in full and split views.
-2026-09-09
-Codex CLI
-0.154.0
-$
-npm
-install
--g
-@openai/codex@0.154.0
-View details
-See the full release notes on GitHub.
-Full release on Github
-2026-09-08
-Codex app
-26.903
-New features
-Added a configurable shortcut to open web links in your default browser.
-Added
-Open with > New tab
-to file diffs so you can open a source file at the selected line in the app.
-Performance improvements and bug fixes
-Improved recovery and responsiveness when reopening chats or sending messages while a chat resumes.
-Fixed duplicate follow-up messages appearing in restored chat history.
-2026-09-08
-ChatGPT for iOS
-1.2026.244
-New features
-Reference other tasks directly in the composer with
-@
-mentions.
-Answer live questions while Codex continues working, without losing your draft.
-Explore files with Back navigation, recent files, and remembered reading positions.
-Choose a starting branch for new worktrees, or include your current local changes.
-Worktree setup can now continue in the background on iOS 26, with progress shown in a Live Activity.
-Improvements and bug fixes
-Voice now respects your selected model and reasoning effort.
-Restored missing delegated-task messages and fixed navigation between linked tasks.
-Code reviews now complete more reliably, without duplicate activity or stuck running states.
-Fixed crashes and stale queued messages when switching from Queue to Steer.
-Improved reconnect reliability and preserved device pairing during temporary service outages.
-Resolved duplicate plugin skills in composer suggestions.
-2026-09-05
-Codex MCP server removed
-The
-codex mcp-server
-command and standalone
-codex-mcp-server
-binary have been removed after their deprecation on August 24, 2026. Update integrations that launch either command before upgrading Codex.
-Use the
-Codex app server
-for integrations. The app-server command is experimental and isn’t supported for production workloads.
-See the
-migration guidan
+LocalAgentControl
+@jif-oai
+#47272
+Allow Guardian sync review across compaction hash differences
+@felixxia-oai
+#47275
+Enable Guardian thread context by default
+@felixxia-oai
+#47281
+Add regression coverage for message board unsubscribe persistence
+@jif-oai
+#47287
+Update the Guardian extra-policy snapshot for retained instructions
+@felixxia-oai
+#47292
+Consolidate agent operations in the
+AgentControl
+implementation
+@jif-oai
+#47301
+Separate local agent runtime state from controller handles
+@jif-oai
+#47302
+Use compact display metadata for Guardian review threads
+@charliemarsh-oai
+#47303
+Clean up legacy Guardian thread metadata in SQLite
+@charliemarsh-oai
+#47317
+Enable
+/import
+in remote and local daemon sessions
+@etraut-openai
+#47318
+Offer explicit recovery for incompatible background servers
+@etraut-openai
+#47319
+Match agent status symbols to the selected row style
+@etraut-openai
+#47320
+Fix Escape navigation in read-only agent sessions
+@etraut-openai
+#47321
+Honor the system clock preference across more TUI timestamps
+@etraut-openai
+#47322
+Render TUI Markdown lists with Unicode bullets and checkboxes
+@etraut-openai
+#47323
+Persist resume metadata in compaction checkpoints
+@owenlin0
+#47325
+Keep report reason tags within Sentry limits
+@ningyi-oai
+#47326
+Restrict MCP OAuth authorization endpoints to HTTP(S)
+@viyatb-oai
+#47327
+Preserve image generation request IDs on failure
+@chrisdong-oai
+#47329
+Standardize TUI menu description wording and punctuation
+@etraut-openai
+#47330
+Identify failed SQLite databases in
+codex doctor
+output
+@dkovalenko-oai
+#47331
+Avoid redundant spacing above the transcript composer
+@fcou

@@ -40,6 +40,23 @@ Qoder Release Notes
 This page lists the release history for Qoder in reverse chronological order. Haven’t downloaded yet?
 Get it now
 ​
+December 31, 2026
+Qoder 0.6.14
+Everyday Polish
+Improvements
+PDF questions
+: Select multiple passages or areas in a PDF, add a question to each, and send them all at once.
+Office documents
+: Save your changes as a separate copy when a save conflict occurs in a local Word, Excel, or PowerPoint file.
+Computer Use
+: Improved protection for sensitive input during recordings on macOS.
+Fixes
+Fixed an issue where Qoder still offered to save a copy after the original Excel file was moved or deleted.
+Fixed an issue preventing users from viewing or changing proxy settings during initial sign-in.
+Fixed an issue where some plans could not be previewed after restarting Qoder.
+Fixed a missing horizontal scrollbar during code review.
+Fixed an issue where the last few lines of long files appeared blank during code review.
+​
 December 29, 2026
 Qoder 0.6.13
 Everyday Polish
