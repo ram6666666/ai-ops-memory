@@ -18,8 +18,8 @@
     "openai-chatgpt-release-notes": {
       "baseline_at": "2026-09-28T16:44:39+00:00",
       "content_type": "text/html; charset=utf-8",
-      "last_changed_at": "2027-01-01T16:40:37+00:00",
-      "sha256": "9c566f259bb19fbeb9edf8205809c8fe94d900e3931ea1d4df05981d452c3ce9",
+      "last_changed_at": "2027-01-02T15:19:02+00:00",
+      "sha256": "74f60592b12afa1b74fe067bf4918d9051f764a74c109070fcaca3882d38b5c5",
       "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
     },
     "openai-codex-changelog": {
